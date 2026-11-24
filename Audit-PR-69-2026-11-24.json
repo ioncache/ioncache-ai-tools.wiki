@@ -1,0 +1,3786 @@
+{
+  "approval": "cf609c5d7c2676d5e7108abe8a7b5ce71873cee66de2479633d00ccfc49dde92",
+  "assignment": "A0008",
+  "code_commit": "ca360be346139543abede2da57f5346afad5282f",
+  "consumed_assignments": 8,
+  "history": [
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0001",
+      "outcome": "complete",
+      "report_digest": "e5f988b98d5fcf32abea308c9b097cf10a0cc008bef039f80770dfb787792a94",
+      "role": "preflight",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0002",
+      "outcome": "complete",
+      "report_digest": "629251f86cdf4fa4134e24b7087fba87b5d5ef57edc60f551c8c14a5242ee64e",
+      "role": "prepare",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "88205047c76eb4d5ea0a31a1b582b5f6ce7d9343b31e126fc5ca4ba6168b19fe",
+      "code_commit": "38617c6cff0bcc7dd82dbcc507d255c1688e2458",
+      "id": "A0003",
+      "outcome": "complete",
+      "report_digest": "0ca99b41aab9b1aebcf84b1a602ff472f81bda5e5d529f5e3dcb64b116a3b63f",
+      "role": "implement",
+      "task": "implement-issue-61",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+      "code_commit": "38617c6cff0bcc7dd82dbcc507d255c1688e2458",
+      "id": "A0004",
+      "outcome": "blocked",
+      "report_digest": "c0c9a166036e6e8d52d55aa790e69964919501165d9c2967c2cf727cdb451f28",
+      "role": "review",
+      "task": "implement-issue-61",
+      "worker_digest": null
+    },
+    {
+      "attempt": 2,
+      "audit_disabled": null,
+      "before_snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+      "code_commit": "38617c6cff0bcc7dd82dbcc507d255c1688e2458",
+      "id": "A0005",
+      "outcome": "complete",
+      "report_digest": "a46db2666d1372b93d1ecb9161451941c190bc7ad2e515bfcfaf016a8d397b69",
+      "role": "review",
+      "task": "implement-issue-61",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+      "code_commit": "38617c6cff0bcc7dd82dbcc507d255c1688e2458",
+      "id": "A0006",
+      "outcome": "complete",
+      "report_digest": "399af9e195ae7b54ca06c9e40a2345112f5d2b16fcb318426ac6691aaae2dd79",
+      "role": "commit",
+      "task": "implement-issue-61",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "2c4bcc4489fa29eddae349eae1fc80855db46c31f25080eda5eb5a31f9e8ff4a",
+      "code_commit": "f31b19f5887884a66cd862f108ae95a526e90f24",
+      "id": "A0007",
+      "outcome": "blocked",
+      "report_digest": "4e7b577064d06640679a826fe34fd74eefe7e38047f2454cb1cb348e69a843e1",
+      "role": "draft",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 2,
+      "audit_disabled": null,
+      "before_snapshot": "5c1f79998f7189d8f9a55a11bb1bdc29a3094bb575a15ce26a427b97522134ef",
+      "code_commit": "ca360be346139543abede2da57f5346afad5282f",
+      "id": "A0008",
+      "outcome": "reserved",
+      "report_digest": null,
+      "role": "draft",
+      "task": null,
+      "worker_digest": null
+    }
+  ],
+  "inputs": [
+    {
+      "digest": "f74b69ccfe3ee6b88caa23eb086edf22f63f11051cfe21ee032f41700b8cad22",
+      "role": "requirements"
+    },
+    {
+      "digest": "f74b69ccfe3ee6b88caa23eb086edf22f63f11051cfe21ee032f41700b8cad22",
+      "role": "design"
+    },
+    {
+      "digest": "7f1c72b225d5940a2c16471e7335ea9b8b9d762684c185ef1920d94cd59bff1c",
+      "role": "plan"
+    },
+    {
+      "digest": "9be31a34b77280b60dcb10c201a9f936c5a6963fe2601bad491ddbabba235490",
+      "role": "plan"
+    }
+  ],
+  "limitations": [
+    "Publication-reviewed narrative is supplied evidence, not independently proven truth.",
+    "Private inputs, prompts, source objects and raw reports are excluded.",
+    "Missing history remains unavailable; this is not a complete native execution log.",
+    "Hashes detect changed evidence but do not authenticate authors or prove isolation.",
+    "An empty regression list means no relationship was supplied, not no regressions.",
+    "Selected models are requests, not observations; null actual identities remain unknown.",
+    "Native model observations are supplied evidence, not independently authenticated.",
+    "Historical export only: the worktree was not checked and this does not authorize publication."
+  ],
+  "limits": {
+    "assignments": 16,
+    "attempts": 2,
+    "fix_cycles": 2,
+    "review_dispatches": 140,
+    "review_loops": 2
+  },
+  "metrics": {
+    "cost": null,
+    "tokens": null,
+    "worker_durations": null
+  },
+  "models": [
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0002",
+      "record_digest": "dbc124f28181655c761d69fc1e5d77322f0b7705d9fd450d78b6c8d8c424dfb7",
+      "role": "prepare",
+      "selected_effort": "medium",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "7c8aacb7eeb4b112f39027d2c075334aa2395c948a45b178570f16ca060fc922",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "786d82f1887aeea10e81b2f6e9311087aa19b5d6a088497ebf047e12da5fd01e",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "84b9b6a7065ceb0d63d5f491a572ca5c2a26b0a62cf47094d82339127e34b540",
+      "role": "draft",
+      "selected_effort": "medium",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "b41546714fe1ad30a05904777afd5ff766e1da5cc5946f80f2e164beedc13316",
+      "role": "adjudicator",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "9a2877ddc5795b1629a3a6f69e514499cb59d6b52e21c2d8db99028961bf9dd7",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "183acc4b89f5ea57429188357070ee4fb5ebb9bf7b1dd1e8b37f1c1b4c54ee91",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "b0c9064064b972e6e9f3f3ce67047bc48107ffafd38c9542eaef5d0de876a7f6",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "0a848d2046251c229895fbcac43495d4d4ec74b17a46e079b168eca1b305b5bb",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "bac121751c879508b1bc424ae28569e462384d3b47bac8c4254e0083927d8f1a",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "d99da25b46392001d6e35ace3ec96a87bb4cfa495269482431ec494e84b4a7db",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "00f46d3c21f34dac742e5cd3dc7eda6a015c02895e72d7ddd260448ed7030135",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "57851c7aaeb6a175f5540b745b7128cda79a7fbf20ca2b78c24f611917d67ee0",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "bddb66a6db3814983fbf902684e1c6974f2c3e27086ce3e41e66cc5281531d36",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "217b953882142273d574bda7bac6d39c745e1a850aef918c6586188f65191ee6",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "e924458e6e3494fb68c89f0214fd431e7afa2a6eefd4441bf1750b6031e20d42",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "e113561882605de024865af643f7a841f806687c750e5a490835a41d7eab2a60",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "9d3272a191eee8aae8a7eb015c459119a28dc1ec6c030107386c1a885b64de91",
+      "role": "adjudicator",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "35af5cb2b314f85af102d919971dbe72a996190d1dc29af04b7de7d9b65269c4",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "23b8b0f6cc7a878e692a1fe08f4b0f8903dd6dec46f43b186c47b5ff5d9d8ea6",
+      "role": "draft",
+      "selected_effort": "medium",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-sonnet-5-5",
+      "assignment": "A0005",
+      "record_digest": "19ce060eb560eb4140b708456191da23f8002c435044b93bc7895c0bb836c516",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "a859572e9fbdbd8ce446e475461044676be1fb97cd4c1ff70f11a5bc9fa50432",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "22fd6e332774a92b9ab6c82024c3b320287830598c76ca328aeb0215329b7281",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-sonnet-5-5",
+      "assignment": "A0005",
+      "record_digest": "f14c01c0d7807ef211577b592dffffa0a730dcf4954d41eadfb129ec6b29082d",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "95f90a2d9cb53c3293b4b0e9cf0ef9758f8292f20d0937783a9c9c94820229d6",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "d43f60ca04a821dda3c4d63125a8dee868d35e772b26814fd9f5b0fab2cba0eb",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "5cd8f5ab9e6feb089816cb8ace4ba11b18a318bafb0e58880413b5f61b4d2fad",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "621693bd55365e80fb9c27012459eee30c3a419e8e726c9f38796c7c07e49a39",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "7a646389c43e1a19ab4991176861e640c21f49b3b2e2dac6c85c045737a6c040",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "78a346a784629aaa70e0f267dcda76dd22cf405eda22bc8217039b7de84d1b3d",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "96507695ba9070b2271d71b37b3b2afd883f3437b1b357053ef1b0b128b81266",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "fab61e81e9a844276765fa94789783ea9689aa0fa2c52894c8533f56dc48c628",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "8c9f733774255edda800a0574ba1e65d2f4339bdb5b4eadfa485fd578f4c955e",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "145fb4d8de8d7fcdd477d22a67f9607f7ad3dd794bbf146d52baea774f2010a3",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "9c60302a7bce7c4695e72299da8855aa803e9970a6a9362bd1b8818e14b7b886",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "34a2fc476c3939cfc845f4a2ec1e8947ef276e0b317cea3bb17e2a6c67c701c1",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "2b6f1afb2bb30555acdac3c7f874002583f3517ecd7744bbabaafb02af508cad",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0001",
+      "record_digest": "ffe1c3a2f2cee9e05e4002526f9d1b577aa5450e30d858a8368c2f5f08656139",
+      "role": "preflight",
+      "selected_effort": "medium",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "47bd905aaa16d52a6f81e38172d8ec62eb83ed38a551666bf3da89df748d6e86",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "83e92a4d5c371c5fffd672f32d420ea21d06cdbe489c578d97fcf6595c163940",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "89f6316125267ce52b84c2a54103918e4922d4971f6f8f03b11f2a46b4329c73",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "36a8c82b72efa2cf9d1ac4364f849285b4ce9374e7b4121d09f06536fdf3df25",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "9d0adb7a9198558af190453dce894c949d92fa9b43d02dfbe69671d9f4ff5def",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "f3ee7bbe873776a253285866373b0c9ddb8153890ace1e30f938418f70a0beb8",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "67d096ef2e3e786958189b436038b9920a4cdbdf26148401229db0278b46cac6",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "bf9068e9543f96d3b49a4c21926484189cf8899e65bebb4101c16cc1a2675068",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "0e1d3fce44d21a66281c28db57ef83d41feb2a33b0f328ee6c0279cf2cffd85c",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "83f473812e8ce4a533fd7ea34aa83fd202bf32aba8098696273bcce675f4e944",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "cc489f7b994ab717e64aa371680e317c3fdc9b4aef4a40c9bc474e35ebe24010",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "7a4c51b3d507bf20dd8acc8c213443862791ffd494e77b6e53b7bc9edcb80457",
+      "role": "reviewer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "f820e36520dbe4a001777079ca1a4f641d75cdf2885e057a0d57886a08fef393",
+      "role": "fixer",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0003",
+      "record_digest": "d0bddecbd3e32596daf25cb7f74fafcbc4ac64073566189ae2fd9cf324cc4043",
+      "role": "implement",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": "claude-opus-5-5",
+      "assignment": "A0005",
+      "record_digest": "f788760e19140ea7d4f5bece1b7999627dc630223a317cc5fc59857730f26acf",
+      "role": "adjudicator",
+      "selected_effort": "high",
+      "selected_model": "claude-opus-5-5",
+      "source": "native-context"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0006",
+      "record_digest": "9b7d8c149acb5a13b7ef75383c0fd6183640ec688860127d41452592f4c46838",
+      "role": "commit",
+      "selected_effort": "medium",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "86487db805ef754a7a577fcee822341bbe389a6e17bb71deb497d25dc025f5db",
+      "role": "review-owner",
+      "selected_effort": "high",
+      "selected_model": "claude-sonnet-5-5",
+      "source": "unavailable"
+    }
+  ],
+  "models_unavailable": false,
+  "pr": "incremental-planning",
+  "public": {
+    "findings": [
+      {
+        "id": "F001",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Observation is accurate (one ~60-line staged test, snapshot comprehension repeated), but all stages test one cohesive contract (effective lookup of one setting), each stage is labelled, and staging shows precedence transitions directly. A metric/length deviation alone is not a substantive issue; no incorrect behavior or concrete maintenance failure established.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "One test runs about eight scenarios in sequence over shared temp settings files: default value, unrelated opt-outs, a sparse project opt-out with a read-only check, independence from other safeguards, cross-host global disable versus project override, legacy Codex TOML, an unreadable file and repair. The file-snapshot comprehension is repeated inline. At about 60 lines, the test is roughly twice the length of any existing test in the file."
+      },
+      {
+        "id": "F002",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Reviewer itself reports no complexity issue: the embedded lookup is a flat 9-line script and planning_lookup is a single-purpose extractor. Confirmed by reading SKILL.md:83-95 and the helper.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The embedded lookup is a flat, linear 9-line script that takes two positional inputs, has no nesting and reads no global state beyond the plugin's own config API. The planning_lookup helper is a single-purpose 8-line extractor. No complexity issue was found."
+      },
+      {
+        "id": "F003",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: The inline comments state the contract each staged block proves (independence, read-only, cross-host precedence, checker unavailability); claims match plugin_config.synchronize semantics (per-host merge, union of disables, strict re-raise). Accurate present-tense rationale, no defect.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new inline comments in test_incremental_planning_lookup_is_effective_read_only_and_independent label each scenario by the property it asserts rather than explaining a non-obvious decision."
+      },
+      {
+        "id": "F004",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: 'Exactly as Prepare does' is materially accurate: the helper runs the single documented block after substituting the same placeholders SKILL.md tells Prepare to fill. cwd differs (temp root), which does not change what the docstring claims about the command. No consequential inaccuracy.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The planning_lookup docstring says it runs the documented lookup 'exactly as Prepare does', while the helper substitutes the /absolute/plugin and /absolute/project placeholders and runs the block under /bin/sh with cwd set to the temporary root."
+      },
+      {
+        "id": "F005",
+        "rationale": "Final: valid, fixed, Medium. valid/open: The three observations share trigger (reading the new coverage-limit text), incorrect behavior (attributing establishment of cancellation, and in docs/workflows.md resume and worker identities, to preflight/the handoff helper/review acceptance) and consequence (an operator or agent treats cancellation/resume as established when they may remain deferred). Genuine duplicate; merge kept. Verified against source: development_jobs.CAPABILITIES has no resume capability; WORKERS.md says the helper records only fresh_workers and result_delivery, review acceptance covers independent_review, and 'cancellation is the launcher's control; record its availability or defer it'; SKILL.md:174-177 (unchanged) says 'the launcher holds cancellation', which the new SKILL.md:192-195 paragraph contradicts. Issue #61 requires a precise statement of what is and is not established and forbids fabricated capability evidence, so the overclaim is a requirement nonconformance in user- and agent-facing operational text. Bounded: no enforcement change, and WORKERS.md still requires naming deferred capabilities. Correctness rated Medium, documentation and integration Low; Medium is retained because the inaccuracy defeats the specific purpose of this replacement text in four places, not because of category. Then valid/fixed: At the after snapshot, README.md:199-208, docs/workflows.md:89-99, SKILL.md:189-198 and RECOVERY.md:112-121 attribute artifact access and native permissions to preflight, fresh launch and result delivery to the handoff helper ('records'), independent review to review acceptance ('checks'), and cancellation to the launcher, which 'may remain deferred'; docs/workflows.md states no execution step establishes resume and drops worker identities; each says capabilities not yet established are reported as deferred. None claims that preflight, the helper or review acceptance establish cancellation or resume. This matches WORKERS.md:87-92, SKILL.md:171-175 ('the launcher holds cancellation') and the runtime: development_jobs.CAPABILITIES has no resume, observed_launch upgrades only fresh_workers and result_delivery. The integration observation of this phase verifies the correction and raises no distinct remaining issue; residual observations (F040 duplication, F041 record stays deferred, F043 resume wording) were assessed as no action. No unrelated change in the hunks.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new coverage wording says preflight, the handoff helper and review acceptance establish every listed native capability during execution, including cancellation (and, in docs/workflows.md, resume). Nothing in the controller or helper establishes those two."
+      },
+      {
+        "id": "F006",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Wording is slightly ambiguous ('as Prepare already verifies' vs the controller's per-PR preparation that checks merged dependencies), but it mirrors the issue's 'existing prepare contract', CONTRACT.md:74 states the precise owner, and controller enforcement is unchanged. No concrete mistaken action follows, so None under documentation materiality.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "PLANNING.md says a merged cross-PR prerequisite is verified 'as Prepare already verifies'. In this skill 'Prepare' is the planning section, but the merged-prerequisite check is the controller's per-PR preparation (development_run.py requires merged_dependencies to equal the PR's dependencies)."
+      },
+      {
+        "id": "F007",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Reviewer's own rejected candidate. Confirmed: the lookup calls synchronize(persist=False, strict=True), which reads per-host global/embedded/project settings, unions disables, never calls sync_file, and re-raises on unreadable settings. The new test (run by several reviewers) asserts these properties.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected candidate: the documented lookup might compute a different effective value than the hook runtime, write settings, or report enabled on unreadable configuration."
+      },
+      {
+        "id": "F008",
+        "rationale": "Final: valid, fixed, Low. valid/open: docs/workflows.md:92-94 says 'An explicit authorization covering the plan needs no separate trial approval or trial budget', while SKILL.md step 6 and Execute, README.md:204-205 and the issue scope reusable authorization to the plan, models, bounded execution and publication, and SKILL.md keeps 'Do not infer publication or model budgets'. The narrower restatement can be read as plan approval alone sufficing for launch. Impact is low because SKILL.md governs agent behavior and the controller still requires the exact identity and explicit manifest permissions, but it is a user-facing statement of the rule this change introduces and it diverges from the owner. Then valid/fixed: docs/workflows.md:96-99 now reads 'Explicit authorization already given for the plan, its models, bounded execution and publication needs no separate trial approval or trial budget; see step 6 of the skill', the same scope as SKILL.md:48-50 (step 6) and equivalent to README.md:207-208 ('plan, models, limits and publication'). The relative link ../skills/autonomous-development/SKILL.md resolves from docs/. Step 6 still routes choices outside the authorization to actual resolution, so no permission is broadened.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The shared authorization-reuse rule is restated in five places, and docs/workflows.md states a narrower scope ('authorization covering the plan') than its owner (plan, models, bounded execution and publication)."
+      },
+      {
+        "id": "F009",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: The two observations share trigger and text (SKILL.md step 6 / CONTRACT.md 'record it against the identity' without naming a separate record) and are a genuine duplicate; they differ only in assessment. The text is accurate: passing the identity to init --approved is the record the controller keeps (state['approval']), and the wording follows the issue verbatim. The design-coherence consequence (an agent edits approved snapshots and loops on revalidation) is an unestablished chain: CONTRACT.md says content outside the authorization needs new approval and init enforces the exact identity. No concrete mistaken action is established, so None under documentation materiality; an optional clarification (e.g. 'the init --approved identity is the record; disclose the reused authorization in the launch update') would be harmless but is not required.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The guidance says to 'record' prior authorization against the identity, but names no record owner other than passing the identity to init, whose state stores only the identity."
+      },
+      {
+        "id": "F010",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected by the reviewer and confirmed: the inline lookup follows the scripts/review_options.py read-only synchronize pattern, the issue asks for a documented lookup and no new CLI surface, and the self-check executes the documented block so doc/test drift is caught.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: the effective-setting lookup is an inline python -c snippet in SKILL.md rather than a script subcommand."
+      },
+      {
+        "id": "F011",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: The PLANNING.md rows for already-authorized execution and capability failure defer to SKILL.md Execute and state they apply whether or not the guide is enabled; the normative text lives in SKILL.md, which is read regardless of the opt-out. They mirror issue #61's acceptance table. No ownership drift.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: PLANNING.md's examples table includes execution-authorization and capability-failure rows that belong to the independent trial-approval correction."
+      },
+      {
+        "id": "F012",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Conformance confirmation, not a defect: key shipped true in config/defaults.json, documented in docs/configuration.md and README, covered by the executed test that also checks unrelated features stay enabled.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: the new capability conforms to the project opt-out convention."
+      },
+      {
+        "id": "F013",
+        "rationale": "Final: valid, out_of_scope, Low. valid/out_of_scope: The lookup keys embedded overrides by the resolved project path while hook-time feature_settings uses the host cwd unchanged; this cross-consumer difference pre-exists (plugin_config main and review_options use resolved paths too) and the new lookup follows the established explicit-command precedent. Trigger requires unusual configuration with no evidence hosts supply unresolved cwds for symlinked projects. Not introduced by this change and low value. Tracked as https://github.com/ioncache/ioncache-ai-tools/issues/71.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The documented lookup keys embedded global 'projects' overrides by the resolved project path, while hook-time feature_settings uses the host-supplied cwd string unchanged."
+      },
+      {
+        "id": "F014",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: PLANNING.md (~3.2k words) is read once per plan by the orchestrator, is not embedded in worker packets (no script references it), and is the required deliverable of the issue; the opt-out removes the cost. Unavoidable contract cost, not a defect.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "PLANNING.md adds roughly 3.2k words of guidance read during Prepare when the setting is enabled."
+      },
+      {
+        "id": "F015",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: One python3 process reading a fixed set of settings files per Prepare; the new test ran in ~0.46s. No material cost.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The effective-setting lookup and its self-check have negligible, bounded cost."
+      },
+      {
+        "id": "F016",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Errors carry local paths and parse positions, not settings contents, shown to the same local user; no new recipient or durable publication.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new lookup tells the agent to report a nonzero exit 'and its error'; strict synchronize errors can include local settings file paths (home directory)."
+      },
+      {
+        "id": "F017",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: PLANNING.md pairs the child-issue self-sufficiency rule with publication only when authorized, within selected repository/destination/visibility, and never copying private reference material into public issues, as the issue requires.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Requiring a child issue to be assignable 'without relying on chat history' could encourage copying private context into published issues."
+      },
+      {
+        "id": "F018",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Wording-only change; the identity passed to init is the existing private approval record. No new personal-data field or recipient.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Recording a human's existing authorization against the artifact identity adds no new personal-data field or recipient."
+      },
+      {
+        "id": "F019",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: SKILL.md says to report unavailability, continue with the baseline step 4, and that this grants or denies no permission; 'rerun after repair' is conditional on a repair happening. docs/configuration.md also says Prepare continues with the baseline. No stop is created; nothing enforces the rerun.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The sentence 'After the settings are repaired, rerun the lookup before finalizing the plan' could be misread as making plan finalization wait for a settings repair."
+      },
+      {
+        "id": "F020",
+        "rationale": "Final: valid, out_of_scope, Low. valid/out_of_scope: docs/workflows.md:270-272 and README.md:353 are unchanged status statements about review-code orchestration acceptance verification, and review-orchestration-plan.md's 'Trials need separate approval' concerns supervised orchestration trials. No skill, script, workflow or hook references review-orchestration-plan.md (grep), and the autonomous-development section now says no trial approval is needed. Not directly dependent autonomous-development execution guidance, so outside issue #61's correction scope.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "docs/workflows.md still says 'Supervised launch-to-handback trials remain pending' and links review-orchestration-plan.md 'for the trial gate', and that plan says trials need separate approval."
+      },
+      {
+        "id": "F021",
+        "rationale": "Final: valid, fixed, Low. valid/open: Reproduced independently: from a temp project containing tomllib.py, the verbatim documented lookup ran the planted module (printed its marker, exit 7); the same command with python3 -I -B printed 'true' and exit 0, and the explicit sys.path.insert kept the plugin import working. In -c mode sys.path[0] is the cwd, unlike existing plugin entry points that run as script files. Consequences: accidental shadowing (e.g. a project's own json.py or types.py) makes the lookup fail and silently drops to baseline planning; deliberate shadowing executes repository code inside the plugin's read-only settings lookup before implementation. Severity Low because the agent later runs the consuming project's commands anyway and the lookup grants no permission, but the trigger is credible and the fix is trivial. Then valid/fixed: SKILL.md:84 now runs 'python3 -I -B -c'; no other copy of the lookup exists. The self-check passes (executed here: 3 lookup tests OK; reviewers report the full 37-test module OK). test_incremental_planning_lookup_quotes_spaced_paths_and_ignores_cwd_modules plants tomllib.py in the lookup's cwd and asserts exit 0 and 'true'; security, documentation, correctness and project reviewers each executed a discriminating check showing the planted module runs under the pre-fix '-B -c' form and not under '-I -B -c', and unit-tests/test-coverage mutation of the SKILL.md block confirms the test fails without -I. -I does not drop any needed import or the HOME-based host paths; the unavailable-then-baseline recovery is unchanged.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new incremental-planning lookup runs `python3 -B -c` without isolation, so Python modules in the working directory (normally the consuming project root during Prepare) and PYTHONPATH shadow stdlib imports of plugin_config and run as code."
+      },
+      {
+        "id": "F022",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: This is the behavior issue #61 explicitly requires; the text limits reuse to explicit authorization for this content, requires new approval for content outside it, keeps approval distinct from native permission, and init still enforces the exact identity.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The agent now records an existing human authorization against the manifest identity and passes it to init itself, rather than having the human repeat consent or transcribe the hash. Rejected as a security defect."
+      },
+      {
+        "id": "F023",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: The extracted block comes from repository-owned SKILL.md at the same trust level as the test itself and runs against a temp root; no trust boundary is crossed.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "planning_lookup pulls a shell block from SKILL.md and runs it with /bin/sh -c. Rejected: the input is repository-owned test data at the same trust level as the test, and it runs in a temporary root."
+      },
+      {
+        "id": "F024",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: On unreadable settings the lookup exits nonzero with empty stdout and writes nothing; documented response is baseline planning with no permission change. Test asserts this. No defect.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "On unreadable settings, the lookup exits nonzero and Prepare continues with baseline planning. Rejected as a defect: the failed checker grants no permission and writes no settings."
+      },
+      {
+        "id": "F025",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: The gap is real (setUp sets PYTHONDONTWRITEBYTECODE=1 and assertions scan only the temp root), but the read-only contract in the issue and docs concerns settings files; bytecode caches in the plugin's own hooks/scripts are outside it and the hooks already import those modules. No contract regression an assertion would protect.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The lookup's -B (no bytecode) flag is not discriminated by the test, because the patched environment already sets PYTHONDONTWRITEBYTECODE=1 for the subprocess and the test only inspects the temporary root, not the plugin root."
+      },
+      {
+        "id": "F026",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: No guard exists, but the corrected material is prose with no executable behavior; the issue says deterministic checks cannot prove live judgment and to extend adapter checks only if hook/adapter behavior changes (none did). A keyword assertion over prose would protect presentation, not behavior.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "No self-check guards against reintroducing obsolete live-trial approval or live-host qualification wording."
+      },
+      {
+        "id": "F027",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate: the pkill-deny and review-code assertions do not depend on the setting because nothing reads it; the discriminating assertions are the synchronize membership checks. Redundancy only, no missed regression.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The pkill-deny and review-code-allowed assertions in the new test do not depend on the incremental-planning setting, since no hook reads it."
+      },
+      {
+        "id": "F028",
+        "rationale": "Final: valid, fixed, Low. valid/open: SKILL.md documents that the lookup reads embedded-project settings, and the new snippet normalizes the project argument with Path(...).resolve() because synchronize matches global_config['projects'][str(project)] by exact string. The new test never writes a projects mapping and always passes an already-resolved path, so dropping .resolve() or losing embedded-project handling would pass while a user's embedded opt-out is silently ignored. Under the test-gap policy, uncovered branches of new code are actionable by default; this is distinct from the integration candidate about hook-vs-lookup keying (that one concerns divergence between consumers, this one protection of the snippet's own documented behavior). Not a production bug today. Then valid/fixed: test_incremental_planning_lookup_matches_embedded_project_through_a_symlink (lines 429-439) writes a global Claude settings file with projects keyed by the resolved project path, runs the documented lookup through a symlink and asserts (0, 'false'), then flips the override and asserts 'true'. Without .resolve() the key misses and the first assertion gets 'true'; if embedded overrides stopped applying, the same assertion fails. unit-tests and test-coverage reviewers (and the fixer) observed the .resolve() mutation failing. Embedded coverage exercises the Claude global file only; other hosts share the same synchronize code path (fixer-disclosed limitation, not a gap in the done_when).",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new lookup test never exercises a global embedded projects[<project>] override or a non-canonical project argument, so the lookup's documented embedded-project behavior and its Path(...).resolve() normalization are unprotected."
+      },
+      {
+        "id": "F029",
+        "rationale": "Final: valid, fixed, Low. valid/open: planning_lookup substitutes space-free paths, so the documented command's argument quoting is not exercised. A future unquoting would pass the test but make the lookup fail or read the wrong path for spaced install/project paths, silently dropping the guide to baseline. The repository already uses a 'plugin with spaces' pattern for documented commands (codex_adapter_self_check), so the protection is established practice and distinct from existing assertions. Then valid/fixed: The spaced-path test (lines 441-452) runs the documented lookup through a symlinked 'plugin with spaces' root and a 'project with spaces' directory, asserting (0, 'false') with a project opt-out and (0, 'true') after removing it. Unquoting the plugin argument breaks the import (nonzero exit); unquoting the project argument reads the unconfigured sibling 'project' and prints 'true'. Both mutations were observed failing by unit-tests and test-coverage reviewers. planning_lookup's new defaulted parameters keep the existing callers unchanged; no check was weakened.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "planning_lookup substitutes only space-free paths, so the documented command's argument quoting is not exercised for installed plugin or project paths containing spaces."
+      },
+      {
+        "id": "F030",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate that the independence step uses the disabled set as a proxy and cannot check audit (disabled earlier in the test), but no code reads the setting and the skill guard derives denials from the disabled set, so the proxy detects the plausible regressions. Strengthening is optional style.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The 'opt-out leaves the skill ... enabled' step checks the disabled set and a review-code Skill call rather than an autonomous-development Skill call, and cannot check audits because the test itself disabled autonomous-development-audit earlier."
+      },
+      {
+        "id": "F031",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: The false branch is unreachable under supported installs because the catalog ships with the same plugin root as SKILL.md, and the test asserts the catalog entry exists. Extreme-edge-case exclusion with recorded rationale.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The 'name in catalog' false branch of the lookup is untested."
+      },
+      {
+        "id": "F032",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: The correction delta changes only the interpreter flags (-B to -I -B) at SKILL.md:84; the double-quoted placeholders at SKILL.md:94 are unchanged base convention also used by the other documented commands (SKILL.md:73,119,129,220). The trigger needs contrived directory names chosen by the operator who already controls the shell, so it is an extreme edge case without a credible attacker-controlled path or meaningful impact beyond the agent's own privileges. Not introduced by the correction and outside this focused phase.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The lookup template passes the plugin and project roots inside shell double quotes, so a substituted path containing $, backtick or \" would be expanded by the shell."
+      },
+      {
+        "id": "F033",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Reviewer itself rejects the candidate. Verified: planning_lookup gained two defaulted parameters (plugin=ROOT, project=None) whose defaults keep all 11 existing no-argument call sites unchanged; the two new tests (lines 429-457) are short and flat. No behavior, contract or concrete maintenance consequence; any split or constant extraction would be style only.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: the correction's helper and test structure has no substantive complexity issue. planning_lookup gained two defaulted parameters (plugin, project) that express meaningful inputs; the two new tests are short (about 11 and 17 lines), flat (no nesting), and each repeats the feature-name literal locally as the existing sibling test does. The second test covers two invocation-hardening behaviors (quoted spaced paths and -I cwd isolation), which its name states explicitly."
+      },
+      {
+        "id": "F034",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Comment at plugin_config_self_check.py:434 is an accurate WHY comment: synchronize looks up projects[str(project)] without resolving (plugin_config.py:176), plugin_config.main resolves before calling it (line 215), and the documented lookup resolves sys.argv[2] (SKILL.md:90), so normalization is what lets a symlinked argument match. Hook-time feature_settings keys by the host cwd string, a previously adjudicated out-of-scope divergence that this comment does not contradict for the lookup it describes.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Comment 'Embedded overrides are keyed by the resolved root, so the lookup must normalize its argument.' was checked for accuracy and WHY-only form."
+      },
+      {
+        "id": "F035",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Comment at line 447 is accurate: setUp creates an unconfigured self.root/'project' (line 33), so word-splitting '<root>/project with spaces' would pass '<root>/project' as argv[2] and print true instead of false. Reviewers' mutation runs (unit-tests, test-coverage) confirm that unquoting only the project argument fails with 'true'.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Comment 'An unquoted project argument would read the unconfigured sibling `project` and print true.' was checked for accuracy."
+      },
+      {
+        "id": "F036",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Comment at line 454 accurately states the property the planted tomllib.py exercises; plugin_config imports tomllib at module level (plugin_config.py:11) and the lookup runs with cwd=self.root. Phrasing as a property statement rather than explicit rationale is style only.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Comment 'A consuming project's stdlib-named module in the working directory never runs.' was checked for accuracy and necessity."
+      },
+      {
+        "id": "F037",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: The docstring 'Runs the documented incremental-planning lookup exactly as Prepare does' remains true: the helper still extracts the single documented sh block and substitutes the two placeholders Prepare fills; the new parameters only choose those values.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Existing docstring 'Runs the documented incremental-planning lookup exactly as Prepare does.' kept after planning_lookup gained plugin and project parameters."
+      },
+      {
+        "id": "F038",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Observation is accurate: plugin_config.py imports tomllib at line 11 and the planted-module assertion fails without -I only because of that eager import (reviewers' mutation runs and independent discriminating checks confirm it currently detects removal of -I). The loss of protection requires a hypothetical refactor; no current gap, and the next_action already describes how to adapt the test if imports change. Low-value now.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The cwd-module isolation assertion only discriminates because plugin_config imports tomllib at module level."
+      },
+      {
+        "id": "F039",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate: the second assertion at line 439 checks stdout only and would also pass without .resolve(). The first assertion (line 437, 'false' through the symlink with returncode) already detects loss of normalization (mutation-confirmed by unit-tests and test-coverage); the second guards against a stuck-false value, and a nonzero exit still fails it via empty stdout. No distinct regression is missed.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The symlink test's re-enable assertion checks only stdout and would also pass without path normalization."
+      },
+      {
+        "id": "F040",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Verified duplication: SKILL.md:171-175 (unchanged base) and the corrected 189-198 both state the preflight/handoff helper/review acceptance/launcher mapping; both agree with each other, WORKERS.md:87-92 and development_run.observed_launch today, so no reader is misled. The second paragraph is the issue-required replacement for the qualification disclaimer, which must name concrete obligations and the coverage limit (issue #61 Additional scope), so some restatement is justified; the earlier pointer form it replaced was the F005 overclaim. Merged documentation and design-coherence observations share trigger, behavior and consequence. The design-coherence reviewer's Act/P3 is a reviewer claim; under the documentation-materiality policy a currently accurate restatement with speculative drift risk is not an actionable correction in this change.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The corrected SKILL.md Execute paragraph restates the per-step capability attribution already given in the unchanged paragraph at lines 171-175."
+      },
+      {
+        "id": "F041",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Both reviewers considered and rejected it. Verified: observed_launch upgrades only fresh_workers and result_delivery (development_run.py:611-626) and development_run_self_check asserts independent_review stays 'deferred'; the corrected text consistently says review acceptance 'checks' independent review and reserves 'records' for preflight and the handoff helper, matching WORKERS.md:90-91 ('Defer independent_review to review acceptance, where category coverage is checked'). Reporting the stored status as deferred is conservative and accurate; category coverage acceptance is reported separately. No overstatement or blocking results. Record behavior is pre-existing design, not introduced by the correction.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Corrected docs say review acceptance 'checks' independent review, while the stored capabilities record for independent_review is never upgraded from deferred."
+      },
+      {
+        "id": "F042",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Replacing 'worker identities' with 'worker launch' aligns the list with the issue's enumerated obligations (fresh workers) and the other three corrected documents, as F005's next_step asked. The identity visibility limitation is still disclosed at docs/workflows.md:64 ('Reported null identities remain visibility limitations'). No lost information.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered: the correction replaced 'worker identities' with 'worker launch' in the list of capabilities that offline checks do not establish."
+      },
+      {
+        "id": "F043",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: The two sentences at docs/workflows.md:94-96 can be read as implying a deferred resume record, while development_jobs.CAPABILITIES has no resume capability. The sentence also reads naturally as scoped to the recorded capabilities, and the preceding clause states precisely that no execution step establishes resume, which is the accurate coverage limit the issue requires. User-facing doc, not agent-loaded; no mistaken action follows (a reader who finds no resume record already knows resume is unestablished). Not material under the documentation policy.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "docs/workflows.md says no execution step establishes resume and then that capabilities not yet established are reported as deferred, implying a deferred resume record that preflight never produces."
+      },
+      {
+        "id": "F044",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected regression hypothesis, verified: -I removes the cwd entry, user site and PYTHON* variables, but plugin_config imports only stdlib (plugin_config.py:1-11), the lookup inserts hooks/scripts explicitly (SKILL.md:87), and HOME/CODEX_HOME/COPILOT_HOME are read via os.environ, unaffected by -I. The tests extract and execute the single documented block. Executed: 3 lookup tests pass; several reviewers report the full 37-test module passing.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected regression candidate: adding -I to the documented lookup does not break its contract with plugin_config, and the two new tests exercise the documented command rather than a copy."
+      },
+      {
+        "id": "F045",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate: five added subprocess launches; measured 0.6-0.9s for all three lookup tests. The subprocess is the point of the tests (exercise the documented shell command's quoting, normalization and isolation end to end), bounded and constant. No worthwhile correction.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The two new self-check tests add five Python subprocess launches of the documented lookup."
+      },
+      {
+        "id": "F046",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: No regression: -I adds no I/O or work and skips user-site processing; one lookup per planning pass.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Adding -I to the Prepare lookup introduces no performance regression."
+      },
+      {
+        "id": "F047",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate but immaterial: a few added lines in a user-invoked skill and recovery guide; not embedded in reviewer or validator packets, so no multiplication. No consequence.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The capability-attribution rewording slightly lengthens skill text loaded into context."
+      },
+      {
+        "id": "F048",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate that no self-check asserts the corrected prose. The exception rests on the approved contract: issue #61 Acceptance and verification directs reviewing guidance as planning outcomes, not keyword-presence assertions, and states deterministic checks cannot prove live model judgment. The changed prose has no executable behavior; the executable part of the delta (the SKILL.md lookup) is covered by mutation-discriminating tests. Not a production bug masquerading as a test gap.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The capability-attribution and authorization-reuse wording corrections have no self-check assertion."
+      },
+      {
+        "id": "F049",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected: -I cannot remove a dependency the lookup needs (stdlib-only imports, explicit path insert), and any nonzero exit still takes the documented unavailable-then-baseline path (SKILL.md:102-105) that grants or denies nothing, so no unrecoverable state. The flag removes a cwd-shadowing failure mode. Python < 3.11 lacks tomllib with or without -I (pre-existing).",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered whether adding -I to the incremental-planning lookup could make the lookup fail on hosts and leave Prepare without a path forward. Rejected."
+      },
+      {
+        "id": "F050",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected: WORKERS.md defines deferred as non-blocking and only an observed absence (missing) blocks preflight (WORKERS.md table; SKILL.md:175; RECOVERY.md row 'Required capability or evidence absent'). The corrected text is reporting guidance, not a gate; it removes the earlier implication that the handoff helper and review acceptance complete every deferred obligation. The authorization-reuse sentence removes the trial-approval stop and still routes out-of-scope choices to step 6.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered whether the corrected capability attribution (notably cancellation 'may remain deferred' and 'no execution step establishes resume') could be read as an obligation that no step satisfies, stalling a worker. Rejected."
+      },
+      {
+        "id": "F051",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate but style-only: each of the three new tests assigns name = 'autonomous-development-incremental-planning' and the staged test repeats the read-bytes snapshot comprehension, which is an existing file convention. No incorrect behavior, contract or concrete maintenance consequence beyond a trivial rename edit. The snapshot-comprehension part is the same observation settled as F001; the literal repetition adds nothing substantive.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Each of the three new tests redeclares the setting-name literal, and the read-bytes snapshot comprehension repeats within the staged test."
+      },
+      {
+        "id": "F052",
+        "rationale": "Final: valid, out_of_scope, Low. valid/out_of_scope: Genuine duplicate of settled F013 (lookup-embedded-project-key-resolution): same trigger (resolved lookup argument vs hook-time feature_settings using data['cwd'] unresolved), same behavior and consequence. The reviewer supplies no new evidence; plugin_config.main and review_options already resolve. Merged into F013's out_of_scope disposition. Tracked as https://github.com/ioncache/ioncache-ai-tools/issues/71.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: the lookup resolves the project path before matching embedded `projects` overrides, while hook runtime feature_settings passes the unresolved hook cwd, so the two could differ for a symlinked project with an unresolved embedded key."
+      },
+      {
+        "id": "F053",
+        "rationale": "Final: valid, out_of_scope, Low. valid/out_of_scope: The behavior is real: plugin_config.settings() keeps only names in the running copy's catalog and reconcile() rebuilds features from it, so an older writer drops the new key and a newer copy restores default true. It is a pre-existing, documented limitation of catalog reconciliation ('Mixed-version preservation of new settings is not supported', docs/configuration.md:145) that applies equally to keys added in #55 and #63; this change adds no new mechanism. Consequence is bounded to re-enabled planning guidance (no gate, no permission change) and is recoverable by refreshing host copies and resetting the value. Related documentation scoping is assessed separately as F056. Tracked as https://github.com/ioncache/ioncache-ai-tools/issues/72.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected: an older cached plugin copy syncing the global settings file would drop the unknown `autonomous-development-incremental-planning: false` key, silently restoring the default."
+      },
+      {
+        "id": "F054",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate: the preflight / handoff helper / review acceptance / launcher attribution now appears in README.md, docs/workflows.md, RECOVERY.md and two SKILL.md paragraphs, with WORKERS.md as owner. All copies currently agree with each other and with development_run.observed_launch (verified for F005 and F040; README and workflows hunks re-read here). These user-doc restatements are the fix cycle 1 correction of F005, which replaced the obsolete live-host disclaimer in exactly these documents as issue #61 requires ('Update directly dependent skill, contract and user documentation'). The cost is a hypothetical future coordinated edit with no current inconsistency; same pattern and rationale as settled F040, extended to the documents F005 corrected. No current defect or concrete mistaken action.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The per-capability attribution (preflight -> artifact access and native permissions; handoff helper -> fresh launch and result delivery; review acceptance -> independent review; launcher -> cancellation, may stay deferred) owned by the WORKERS.md preflight table is newly restated in README, docs/workflows.md and RECOVERY.md, in addition to the two SKILL.md copies."
+      },
+      {
+        "id": "F055",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected, confirmed: CONTRACT.md 'Planning records' maps PLANNING.md records onto existing schema-1 fields and restates rules that already held at base (cross-PR task edges need the PR edge was at base CONTRACT.md:82; approved manifests are never rewritten; schema 1 has no optional tasks). The mapping is inert when no planning records exist, and the issue places this mapping in CONTRACT.md (proposed change 2). Disabling the guide still restores baseline step 4 without new obligations.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered and rejected: CONTRACT.md's new 'Planning records' section is read in step 5 regardless of the incremental-planning opt-out."
+      },
+      {
+        "id": "F056",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: The first sentence ('Do not mix old and new catalog writers while using the new review controls') is narrower than the exposure, which covers every newly added key including this one. However the same paragraph states the mechanism generically ('An older cached plugin removes keys it does not recognize ... Mixed-version preservation of new settings is not supported'), so the operational instruction is not concretely misleading. The sentence is unchanged from #54 and was equally narrow for the keys added in #55 and #63. The consequence of a misread is re-enabled advisory guidance, recoverable by refreshing copies. Low materiality under the documentation policy; not a required correction for this change. Tracked as https://github.com/ioncache/ioncache-ai-tools/issues/72.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The mixed-version catalog-writer warning is scoped to 'the new review controls', but the new autonomous-development-incremental-planning key has the same exposure."
+      },
+      {
+        "id": "F057",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Accurate presentation observation: the README paragraph names internal components and has one unwrapped long line (README.md:207). The statements are correct against WORKERS.md and development_run.py, and they are the required replacement for the obsolete 'not yet live-host qualified' disclaimer. Line wrapping and component naming are style; no mistaken action follows. The duplication aspect is covered by F054.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The README paragraph replacing the 'not yet live-host qualified' disclaimer names internal components (preflight, handoff helper, review acceptance) and has one unwrapped long line."
+      },
+      {
+        "id": "F058",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: No material cost: one boolean key added to an existing catalog parsed by defaults(); no new file read, loop or subprocess on the hook path. The reviewer reports it as negligible itself.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new catalog key is parsed by plugin_config.defaults() on every hook invocation and synchronized into complete global settings files."
+      },
+      {
+        "id": "F059",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Not a new finding: a reconfirmation of settled F014, F015, F045, F046 and F047 with no contradicting evidence. The snapshot is the same post-fix tree those decisions assessed.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rechecked the settled cost decisions (F014 PLANNING.md size, F015 lookup cost, F045 test subprocesses, F046 -I flag, F047 rewording length) against the final snapshot; no new contradictory evidence."
+      },
+      {
+        "id": "F060",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected, confirmed: PLANNING.md:18-20 states the questions are to investigate and answer, 'not mandatory prompts to the human', asking only when missing information materially changes the choice, matching issue #61 line 142. The unresolved-decision row (PLANNING.md:323) says to record provisional assumptions and continue authorized design. Prepare is the direct-user, pre-approval phase, and genuine user input must remain reachable. No stop is created.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered whether 'Ask only when missing information materially changes the choice' makes PLANNING.md a question gate that stops an unattended worker. Rejected."
+      },
+      {
+        "id": "F061",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected, confirmed: Prepare already requires running python3 development_run.py validate (SKILL.md:73), so a host unable to run Python cannot complete Prepare for unrelated reasons; the documented unavailable-then-baseline path (SKILL.md:101-104) covers an unobtainable result and grants or denies nothing.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Considered whether a host that cannot run the Python lookup at all (no nonzero exit to observe) leaves Prepare without a defined path. Rejected."
+      },
+      {
+        "id": "F062",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Confirmation, not a defect. A grep of the candidate docs finds 'trial' only in the corrected 'no separate trial approval' sentences (README.md:208, docs/workflows.md:97-98, SKILL.md:201, RECOVERY.md:117, PLANNING.md:325, copilot-instructions.md:146) and the unchanged review-orchestration status lines already settled out of scope as F020.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Confirmed the corrected execution wording removes the obsolete live-trial approval stop without weakening real authorization: existing explicit authorization is recorded against the identity by the agent, missing capabilities and host denials are reported with evidence and recovery options, and only uncovered choices are asked."
+      },
+      {
+        "id": "F063",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected, confirmed: read_settings only parses the target; settings() accepts only catalog-named booleans; the lookup prints a single true/false that selects guidance; persist=False performs no write. Hooks already read the same project settings paths. No consequence crosses a trust boundary.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The lookup resolves and reads consuming-project settings files, which could be symlinks to arbitrary local files."
+      },
+      {
+        "id": "F064",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Duplicate of settled F016 (error paths shown to the same local user) and F024 (fail-closed nonzero exit): same trigger and consequence. The traceback reaches only the local agent that ran the command; no new recipient.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "On unreadable settings the lookup exits with an uncaught Python traceback on stderr."
+      },
+      {
+        "id": "F065",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Confirmation that the lookup tests kill the resolve/strict/persist/-I/quoting mutants; not a gap. Consistent with settled F028, F029, F038, F039 and with the unit-tests report's settled_reconciliation. The one undetected mutant (-B) is assessed as F068.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Rejected gap: the new lookup and default are covered by assertions that detect each consequential regression tried."
+      },
+      {
+        "id": "F066",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Genuine duplicate of settled F031 (planning-lookup-catalog-missing-name-branch): same unasserted false branch, same unreachable trigger under supported installs, same safe-direction consequence. Merged into F031.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The lookup's `name in catalog` false branch has no assertion."
+      },
+      {
+        "id": "F067",
+        "rationale": "Final: valid, out_of_scope, Low. valid/out_of_scope: Verified more strongly than the reviewer: the only occurrence of 'Cross-PR task dependencies also require an explicit PR dependency' is scripts/development_manifest.py:221, and test_invalid_graph_scope_and_limits_are_rejected (development_run_self_check.py:4072-4085) covers limit, cycle, scope, worktree and branch mutations but no cross-PR task edge without a PR edge. So the rule is untested. But the rule and its documentation pre-date this change (base CONTRACT.md:82 already stated it); the new table only restates it, and issue #61 excludes controller/schema changes and asks for existing checks only. A pre-existing gap outside this change's behavior; a real follow-up candidate, not a correction here. Tracked as https://github.com/ioncache/ioncache-ai-tools/issues/73.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The new CONTRACT.md planning-records table restates the existing rule that cross-PR task edges need a PR edge; a grep found no self-check asserting that validation message."
+      },
+      {
+        "id": "F068",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Mutation observation reproduced: in a /tmp copy, changing 'python3 -I -B -c' to 'python3 -I -c' left the three incremental_planning tests passing and created hooks/scripts/__pycache__ in the copied plugin root; the unmutated copy created none. The cause is real new detail since F025 (-I implies -E, so the inherited PYTHONDONTWRITEBYTECODE no longer suppresses writes). It does not contradict F025's premise, though: the read-only contract in SKILL.md ('reads ... settings without writing them') and docs/configuration.md ('no settings file is written') concerns settings files, and the bytecode a -B regression would write is the same plugin_config .pyc already written into the plugin's hooks/scripts by every hook (hooks.json runs python3 guidance.py without -B and guidance.py imports plugin_config) and by CI's self-check run (validate.yml sets no PYTHONDONTWRITEBYTECODE). The path is gitignored and the worktree already contains hooks/scripts/__pycache__/plugin_config.cpython-315.pyc. An assertion would protect no observable contract, so the reviewer's Act is not adopted. Merged into settled F025.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "No test detects loss of the lookup's -B flag, and because -I makes the child ignore the patched PYTHONDONTWRITEBYTECODE, such a regression would write __pycache__ into the plugin root, which the self-check points at the repository tree."
+      },
+      {
+        "id": "F069",
+        "rationale": "Final: invalid, ignored, Low. invalid/ignored: Rejected, confirmed equivalent: synchronize defaults catalog to defaults() when omitted, and with persist=False a harness only forces read_settings, which for a missing file reconciles an empty document to the full catalog, identical to the {'features': catalog} branch. No distinct regression to catch.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "Dropping catalog=catalog or passing harness 'claude' to synchronize is not detected by the tests."
+      },
+      {
+        "id": "F070",
+        "rationale": "Final: valid, ignored, Low. valid/ignored: Genuine duplicate of settled F026 and F048 (no assertions over corrected prose; issue #61 line 257 directs planning-outcome review over keyword-presence assertions and states deterministic checks cannot prove live judgment). The added docs-table parity point is a pre-existing absence at base, not a regression of this change. Merged into F048.",
+        "review": "5811b9c73c134791a63b936cbfb67800",
+        "summary": "The trial-approval wording correction, PLANNING.md guidance and docs/configuration.md table entry have no assertions."
+      }
+    ],
+    "limitations": [
+      "The run was stopped before audit-initial, audit-final and ready, so no in-run audit was published; this archive was exported with the audit helper's archive command and published by hand.",
+      "The draft step's first attempt was denied by the host permission classifier; the branch was pushed and draft PR #69 opened by the human. The retry found the PR but exhausted its report-validation allowance on formatting errors, so its report was never accepted.",
+      "After review, the branch was rebased onto main twice. The first rebase left the PR's own patch identical, and the recorded review base was repointed by an authorized manual edit of the private run state. The second rebase, onto #70, required resolving conflicts in README.md, docs/configuration.md, skills/autonomous-development/CONTRACT.md and RECOVERY.md; those merged texts were not reviewed by the run.",
+      "Real pre-existing defects found during review were not fixed in this change and are tracked separately as issues #71, #72 and #73.",
+      "Worker identities and most actual model identities were not observable; token usage, cost and durations are not captured."
+    ],
+    "method": "Two full review loops over all twelve enabled categories (security, code complexity, comments, unit tests, documentation, design coherence, correctness, integration, privacy, performance, test coverage and the project autonomous-continuation rule), each followed by independent adjudication, plus one focused review of the single fix cycle. Reviewers, adjudicators, implementer and fixer used claude-opus-5-5 at high effort; preflight, prepare, commit, draft and review ownership used claude-sonnet-5-5. Actual model identities were reported as unavailable by most workers and are not inferred from selection.",
+    "regressions": [],
+    "summary": "Implements issue #61: autonomous-development Prepare gains an incremental delivery planning guide (PR slicing, feature-flag decision, issue structure) behind the default-enabled autonomous-development-incremental-planning opt-out, read through an isolated read-only lookup, and obsolete live-trial approval wording is replaced with concrete preflight obligations. The run implemented, reviewed and committed the change; draft PR #69 was then pushed and opened by hand after the host permission classifier denied the draft worker. The run was stopped before its initial and final audit and readiness steps, so this record is a manually published historical archive rather than an in-run audit publication.",
+    "verification": "Loop 1 adjudicated 31 assessed findings: five Act corrections (one Medium, four Low) were applied in one fix cycle and verified fixed; the focused review of the fix found no actionable issue; loop 2 found no actionable issue. Implementer and fixer ran the approved checks (plugin configuration self-check, development run and workflow self-checks, em-dash scan, release check), and mutation runs confirmed the new lookup tests detect removal of path resolution, argument quoting and isolated mode. After two later rebases the full pytest suite (731 tests), the workflow self-check and the release check passed on the final branch."
+  },
+  "reviews": [
+    {
+      "assignment_ids": [
+        "A0005"
+      ],
+      "available": true,
+      "base": "38617c6cff0bcc7dd82dbcc507d255c1688e2458",
+      "events": [
+        {
+          "evidence_digest": "4db46ffb9d73ba9b329b03756562c4d82c4b484e6babb46c66b1d27962fde125",
+          "sequence": 1,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:33:43.362778+00:00",
+          "type": "start_review"
+        },
+        {
+          "evidence_digest": "ae79824146317cbf007e68b563ff7dd4120afe2f480324fe0635ece71b21c33e",
+          "sequence": 2,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:37.658793+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "631e7e24432def29ed39a131edc55b3d6456c3c510a8a9a6df5055cf40c545a8",
+          "sequence": 3,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:37.918611+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "b86874e0b6b0aff2342e4cfe9b127e1fcb481e7dcd33b0df5b99fd4530a8a3b8",
+          "sequence": 4,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:38.129208+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "f24364e2125584e4f9f897df752cbceebeda85671e248f62dbe29cd55e8b44b9",
+          "sequence": 5,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:38.349654+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "2ae03fd07747d1c168b8bc1c6b0fee2e79fb1d78a75aec358517547a688ed2cc",
+          "sequence": 6,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:38.582737+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e792d2d5a35a4293f8e6a94d0544e41c55f77369c6ac77f4bb6545622eaa205d",
+          "sequence": 7,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:38.890216+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "65aedb714b941cf6960e45be4394e403c0cd3b95cc6b8f336c6d4d56a81921cb",
+          "sequence": 8,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:39.124295+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "eae81343186e81699d1cc9ba8aa1d74e7383ecc42093cc5a66ed549d12681db8",
+          "sequence": 9,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:39.365253+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "8321b5563c0f5e0975d337664fbbd2c9571a38eef562224d0d6fe08bdaa0e17e",
+          "sequence": 10,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:39.581033+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "a5fe35905b3cf873fd51c51eb83a7316420c627346803b054856d32bb402dfa7",
+          "sequence": 11,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:39.803615+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "f9e3d158493c306bc6cd5ebfed1d6cf19922c1dd16e5e07379a0055a1e4821d9",
+          "sequence": 12,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:40.022557+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "5401b4683c5ef636736ca11b16fd42ee1389ea5703094310d3221847c366492d",
+          "sequence": 13,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:40.349770+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "3949f19ba9c44f40e05fcb9209e77672703bb7dcaa7147005718aa0c42779c73",
+          "sequence": 14,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:40.589101+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "c70147b81a015e478f2ea97cd00e465068d6d043df6a51ff5f819801635c9fa5",
+          "sequence": 15,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:40.803983+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d9017dac241ef97b7d4f0da65c793e0fbabb460e71005722e812e4fabe2b15c3",
+          "sequence": 16,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:41.018194+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "a7b729a6fec3611f5ed771196b0da65c63e46f4f7019eb4da27bb88a7b1bb1dd",
+          "sequence": 17,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:41.226435+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "fa99ba8f381b6c6d5dfc848c93e3c151968e246c8c49042d7ec8b3a75aedbe58",
+          "sequence": 18,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:41.430633+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "7ecf1f3b22b512b18bbb93e09778017e631e4f80fb91d72c48a00e0c4961d86c",
+          "sequence": 19,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:41.686209+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d89b2444612da0252932f4d0a8f1bd8368d17145af4e33bece6f039388e85b08",
+          "sequence": 20,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:41.890058+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "70622c8702f59c6148e4b247a93f7ac56aa982838e0b22d2684f7f6a1edc488e",
+          "sequence": 21,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:42.116149+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "325c83bde4dd3b4d9eeeb9d24512e96d2d6c8aa61ce8a0293e5ea199968cb27d",
+          "sequence": 22,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:42.330127+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "fe4520348c2ea95d2689c498f7313df45244c07b490a60b0f4608c1e832e5219",
+          "sequence": 23,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:42.578790+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "24edbb54f9b3b8afa580d3b28a73c94f0dc6c35906abf2fd4ca202f063e0d9c5",
+          "sequence": 24,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:42.788047+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "0091cbf6a037f258b3ff5d492c4d39def20c054f0436cf091d483bdb8ed599da",
+          "sequence": 25,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:42.989542+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "36892a0f41d5c69e5a57a5ecbb361c54b65b2ea96488a90cb3d3a44732dbcaa4",
+          "sequence": 26,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:43.193263+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "f507da6c56059c09b08b21ff1f84b4ed9c12c35ecc4a687873918fef17c67aa6",
+          "sequence": 27,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:43.398916+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d3a49279d0b4e85c1dbeb4965149783d5f4fe52dba57b52e3a902602e35796ae",
+          "sequence": 28,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:43.612344+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "3fcda1cec299d5b88da74d56bdcddd1611cd6e4a29c1487e8de71c086d499c4a",
+          "sequence": 29,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:43.829151+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "a0275bfd4a9c4d42715adb64337ef83618db3699080112fa86c8c669c5ab5e19",
+          "sequence": 30,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:44.076620+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "0e146cb3ff9e8b04adc2a2ad2172a00039c2a2cd077aaf70ca7db1eff68d93f0",
+          "sequence": 31,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:44.285333+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "2777ebf9f64f8d30d138df1241858a69b5488df23859b3c7936b1c92d763588d",
+          "sequence": 32,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:44.509352+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "5edcc6b9916f1b34d2de7891066bb366ac5291b8d501feefe2720c3aa7e3b933",
+          "sequence": 33,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:44.729669+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "556101aa060ae3479ad89500de281ee3ff19e40d8df8883734affb83a9593789",
+          "sequence": 34,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:45.027391+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "347e5260161989e30403f01225d7ff1c16148fab6b4954b5abf394ef0702e6b0",
+          "sequence": 35,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:49:45.249664+00:00",
+          "type": "finding"
+        },
+        {
+          "checks": [
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed"
+          ],
+          "evidence_digest": "c63701d697f8e358de403249a8cc1b16ae93cc2afcf72068d7350833fc023e85",
+          "passes": [
+            {
+              "record_digest": "7f67b0935a5da36f07957e2aaa0685e7c2ba675f8509bcb1f947c58d611fa57c",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b134b5c5e20febe269cd467eacf0c4aab288c948a07f59e2878bc0e6e318564d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "2863f1ad3694a9bd658cfc1a86b3ff25aa2b8c9d793797e04463aa32c7a43981",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "7911cec75673f6b07399b090835963c19807a9cf285d3dc1d0d3824615ff70a2",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "ca04d4ce1e884e45a47fe30179eb1b718a54da394c037b295789294ddcc2f80c",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "c120301747a42fe65ac33346f4f66bfc70eec14426e7ef114937baedc75d6c34",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "af1fa011e4bcbf012c9c74ea1316e39b1f2c7c2a4e8c57f792540e7c58d52f4c",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "0650bb1c677d3f1350a931a078b9cb983c5f172533dfd1b5f6b7d75d6018187b",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "abf0a7731d7c261c2008eda8146c8b0e69ee38a361bade4ed81f2f5c72661d1d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "f35054b2a3def66079b8621d5f4eda9403be0417de6a85b9a5ed0ee6e04870af",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "15960a16e1f0327a1afc3a3196873d60a5f342fa25b9bad0ea3fe1154bf636e8",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "fa7078da9061543d7d1f2a4e14b17c993bca2638e3a1dcced73f9ee2bd5af2fb",
+              "worker_digest": null
+            }
+          ],
+          "sequence": 36,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:50:03.287178+00:00",
+          "type": "review_done"
+        },
+        {
+          "evidence_digest": "30b1202db5bc956f02ff6fd148ee37c42f2f2a2f171a73bae10f958ad41b5a17",
+          "finding": "F001",
+          "sequence": 37,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:04.509202+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "dbc59ef5cd865933332b5e109064d5c2c4309297b8fe5b32fffcf0a9fbc24bee",
+          "finding": "F002",
+          "sequence": 38,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:04.697265+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b8d42361cc8b4626b68e47364f577f92ea4858956b277fcd30b4ae41567bc7ae",
+          "finding": "F003",
+          "sequence": 39,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:04.895419+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "5ec9f5853d0b986abab34526698b0f93802bd04b48baa1cb2065ff67b955a086",
+          "finding": "F004",
+          "sequence": 40,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:05.084057+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "48801a4a8bde85e3a1a114bb8a4d9e17a3540f40424d64bfea7215d5bcc411e8",
+          "finding": "F005",
+          "sequence": 41,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:05.276483+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "44956907e7ae794a3767dd2ec1a4a752e1f321213a7a4fe401ad0000e561b103",
+          "finding": "F006",
+          "sequence": 42,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:05.470561+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "93ad9fd5df239c9e0dea5297bad9fd7ce297ff801f2e9a9bc239a0dc24f7d17e",
+          "finding": "F007",
+          "sequence": 43,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:05.651877+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "c6e0a7ebd170735992872c479570ddf27af10173cdb55de5edcd8e3ffae3f23b",
+          "finding": "F008",
+          "sequence": 44,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:05.837236+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "fa6199186beedd09eb915500aefeafa8b747407d3e11c1ed4bb0a5d573460b76",
+          "finding": "F009",
+          "sequence": 45,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:06.026661+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "c857fd8bcbed3fecf5faef7cd456797817e41fde9033c88e7abb2885693ff92f",
+          "finding": "F010",
+          "sequence": 46,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:06.219420+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "4adfafa56afb7ec9a4579d46edb19fb5ccbaa2f9a38b7fc4f32d8862f91844bd",
+          "finding": "F011",
+          "sequence": 47,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:06.443507+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "4f9b57b2086512e19003e8f9c4029fffdeb080596addcadca9a9c1669e0c6cf5",
+          "finding": "F012",
+          "sequence": 48,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:06.648384+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "f2dadca5b23c1c96d9c2ddd4e442e5491ff4effb6afa3386e714e3a166b4920f",
+          "finding": "F013",
+          "sequence": 49,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:06.855492+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "907cf76350fefc6a48d06309687ac75643b93158428ab013858a9498cfb6d4bc",
+          "finding": "F014",
+          "sequence": 50,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:07.059943+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "11ee17b57484a347654b80ff4f0520fb0cd0be375c8465597ea6a50a4bebb315",
+          "finding": "F015",
+          "sequence": 51,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:07.262423+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "4f0fdb5cb7ff03c8e289e801220e0b7e4a4d2df8d1ce4eae5df984e3f2da9d33",
+          "finding": "F016",
+          "sequence": 52,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:07.451234+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "1d30831bcd89b75907de939376bc23850d4d3b54a1543b8303562b75617240ca",
+          "finding": "F017",
+          "sequence": 53,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:07.633549+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "0a56d26dc9459a741d773d4b3939cad0e6e9f344facad417d24ecc3fef593014",
+          "finding": "F018",
+          "sequence": 54,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:07.821021+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "566f4b2d6bc4604e2989d9b5a172ac724bd4005103a03bc0d169880652886ebb",
+          "finding": "F019",
+          "sequence": 55,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.025683+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b018289f0031c4e6feff1ccb8e0d9748d404e909f8a1eb38fd92ba6c9dbd5c2e",
+          "finding": "F020",
+          "sequence": 56,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.216005+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "1d5b27b74020e95171450045505f8ed9025d498248b50c4f6c479660eeaa2690",
+          "finding": "F021",
+          "sequence": 57,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.405369+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "318a78c68f4b964c52697163aaf6c6867559a5c21efee1a1e95139c8f4947346",
+          "finding": "F022",
+          "sequence": 58,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.595113+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "fadeb9104b9ad70aaeaf1e3d3f9c4618dbbddf6d32cc4bfbae64434a7e0fc8e6",
+          "finding": "F023",
+          "sequence": 59,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.799303+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "e83f7d231825a736b7ef1317db07ca0b80294038fc015b21b610a4287c53f44e",
+          "finding": "F024",
+          "sequence": 60,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:08.988218+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "8f6d16a1faf256ad671a17b42bc5821830a8fa5b10ebe9e05ce5c86847bf57ea",
+          "finding": "F025",
+          "sequence": 61,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:09.190199+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "55b9851391ddd8311895372982aae962e379dc4c312a7670d152f4cc33d14124",
+          "finding": "F026",
+          "sequence": 62,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:09.394817+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "15272ff7f3b5bacb362ca0452d30958671d5d7e16602f94fbaca0b88d63270c7",
+          "finding": "F027",
+          "sequence": 63,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:09.581998+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "e04767a6148116007045e6ab6c92018e68575625c619f33c49fb3d1937c66aa7",
+          "finding": "F028",
+          "sequence": 64,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:09.775046+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "0cf6215fd3d34e7bc698e767985e34f00fb85d8a02abc21dfcd7c59717430086",
+          "finding": "F029",
+          "sequence": 65,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:09.964606+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "df2396a6298e5b2d3405e370ad15abe8ea03511929a6dbc7a700e0db1d9ece99",
+          "finding": "F030",
+          "sequence": 66,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:10.149904+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "92898565819f04d44b5906c9cfdcb02e80f26e52a1412d677d89baf35800503c",
+          "finding": "F031",
+          "sequence": 67,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:10.348646+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "cf933e64ad81cae097b9d9b7ebd10bdf7062782c7d007220bdc4bf654e305569",
+          "findings": [
+            "F005",
+            "F008",
+            "F021",
+            "F028",
+            "F029"
+          ],
+          "sequence": 68,
+          "snapshot": "5e186ddbb70526803c996d3e4bf4530dcfb35eb0035b0e9a2a8b93a10eb7c783",
+          "time": "2026-11-23T23:56:22.795733+00:00",
+          "type": "start_fix"
+        },
+        {
+          "checks": [
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "not_applicable"
+          ],
+          "evidence_digest": "2adb1e35c59348a66be4122870ee9d1d6b366fecfaae4c49454401a76d3bfc0d",
+          "results": {
+            "F005": "applied",
+            "F008": "applied",
+            "F021": "applied",
+            "F028": "applied",
+            "F029": "applied"
+          },
+          "sequence": 69,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:00:42.778526+00:00",
+          "type": "fix_done"
+        },
+        {
+          "evidence_digest": "8ea2a8f609984a06edd6ef205e6eac7c95f9a39a9905a1a30ce02e76676f1566",
+          "sequence": 70,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:01:39.458436+00:00",
+          "type": "stop"
+        },
+        {
+          "evidence_digest": "bc9c2acf55c3daebfd19b1d26e89c33cf6f26e702f3dd7385ab3f9524bd1c878",
+          "sequence": 71,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:01:39.671528+00:00",
+          "type": "resume"
+        },
+        {
+          "evidence_digest": "ba28aa7e371e6480c498ea47cd26eda75e5b239392d42a44e53872c437d3ea32",
+          "sequence": 72,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:16.135789+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "1509ea45ff17f2a9a378d5f8e20dbc60749e3c5da154f96eb3c41507e5bfa006",
+          "sequence": 73,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:16.336686+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "a2e58408cb52ffee2b130c9bef98cde4072c3bb11ab0f7f14c7d0555848525fd",
+          "sequence": 74,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:23.968310+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "3e7f65325bed2a9fbd8da6d44a287dc9739e27e2f1ba2d588c3beea170488651",
+          "sequence": 75,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:24.172065+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "9fee4f7334b0d5b5b1f91ab1be0cacbc22109c34039992b6da0e3c1ef4a87175",
+          "sequence": 76,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:24.379705+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "689dd102b4b4113da6834938b892c8cf633b75c326cc440927e4be14bdce4743",
+          "sequence": 77,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:24.578959+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "3bc1d95988bc433495a19bdf6300932046a128fb59917042bd725b88d2acaec9",
+          "sequence": 78,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:24.777536+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "3b2773be3361e749c395598f7e06ea0b23005d7db31409d18941cea646d16adb",
+          "sequence": 79,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:24.969449+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "1d2a3bd540ce601dcc225b4d2c0e1dcb25b36ce9b8cd35e29cd99160ea2a55f8",
+          "sequence": 80,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:25.163567+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "2c71da38f4f0d596352877cbbaeb5b24d546936e19aca4eafb22c83f3cc312ef",
+          "sequence": 81,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:25.370355+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "1ce4dc61d829310785f4e1b1a794d2387dcbca39e6c197031f197c208100c7d3",
+          "sequence": 82,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:25.561848+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d8fb97ad2395cfefdb7252165239c0ff502232da4be611289793aa376a36b6fa",
+          "sequence": 83,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:25.758188+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "8a05e46fec9a8291075c6f3f5035ea855170244d98c55407787f070390c482fd",
+          "sequence": 84,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:25.957893+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "367e9c9ddbd23dbeba90081928f8a2f331a337e83c393165bc702d3066bbfd32",
+          "sequence": 85,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:26.175736+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e13cf6f968e58099d5313a94dfec554e0dc8558e1b53d9499b313f007fcf6b10",
+          "sequence": 86,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:26.408412+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e72d94555efae55cc0654872e97b98a60da34758d9d92189533b4f3b8de3aa76",
+          "sequence": 87,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:26.609062+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "a218364904b7a968e1824568311dbfef48b804a20813a07b6997a14eb1f5ff3f",
+          "sequence": 88,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:26.812777+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e72c315d94aaef1a026ffd7b0e8c9ed1cf70c3d5cfb9ef885dff68721880a35d",
+          "sequence": 89,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:27.004715+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d211cee41ad8f09df9406cdc633e623ec1bf13d7f83b59721d9d26e7cd22effc",
+          "sequence": 90,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:27.216042+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "5959ecf3b6de2686be0b708a8eb1615ee04aa38965cb5413a1895f69abdc7802",
+          "sequence": 91,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:27.421830+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "312a0d8ecff0dce4e72de30e2f7bf06b271d53b7a9e3b001a517e5efba4c4e6c",
+          "sequence": 92,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:27.622818+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "56d7ea38cac02d3d7bb4a9c43a77d26f63cf79c9920209ad26750fcbbb8af5d0",
+          "sequence": 93,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:27.819491+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "829508c7927ab6f942195fc0240f6753453fb45abed431b86c9957a0fe1953ae",
+          "passes": [
+            {
+              "record_digest": "06276c49a6d20b60e74d8319a25c2d37d2be857357340fea11d3607b3dd0bfda",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "e41833a5beab78e0e07a9154148ff744ad03755b7f47b35ff416c62a1156f33d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b63f9b49275640131370d19ebfc367461f70418291ee44d3e8e44b4909bd284d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "e6eff545751d8d026f1ffb38d9421b6fad43ba6e653185987c0a336e6aefbe83",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "076a83fcc78a67a0c9e52b1c502be826b7e5871b03629529bb0cf89a00b105f7",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "63560c690935df5e21726cdf91f0ad094ea55adaccf663e7dffe528c1a7c152d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "0ef966c48cb0335cb3528b34c62b5bfb1b3043366eeb9a5fed3c20009c0afa57",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "19099eaf42a284d00e3920a61f24d3c0edf10baec264ce059a8fef1e6486ccc5",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "8cbe602eb8f526b92606ddaadc8711b022b992d6fb1e35c25b4b7d22522d9d5a",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "1f6f592bce5917ed66e1903782de3684622683b0a04a7305602f604ee4368e06",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "c6a79fcde065ff19321658046452e991474eef4628c64213a9df9e6ca3dd5dad",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "cf4626c2ed06a6bf866ea93c803ff87f5ec38c774dcdf263b92d16d7f23b2126",
+              "worker_digest": null
+            }
+          ],
+          "sequence": 94,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:07:28.013789+00:00",
+          "type": "fixes_reviewed"
+        },
+        {
+          "evidence_digest": "4e31feff45d5d215792f7ae587f4a819ba8615ac51162f4eb527b0bbd5184028",
+          "finding": "F032",
+          "sequence": 95,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:00.980238+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "5b293c7d8be9d7f4a2f4665f0410535f914319a31e613fe506a39429a9836a2b",
+          "finding": "F033",
+          "sequence": 96,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:01.190468+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "a8e57104c61157609198728638078517036c7e985259d58d493b11d4c6bfccad",
+          "finding": "F034",
+          "sequence": 97,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:01.396614+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "1cea76c386c943d68a491f2cbe8658f067b7a0156b910a9715bc7cb426fc65ca",
+          "finding": "F035",
+          "sequence": 98,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:01.605225+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "def69870c4736856c713685214b4a65c51dd3ee15b712c1731092d8474dc8739",
+          "finding": "F036",
+          "sequence": 99,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:01.823923+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "af9e78329a269af5eaa38962906fd27f3dae007f3b59e3e8d72969f210126232",
+          "finding": "F037",
+          "sequence": 100,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:02.036603+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "fbe4e99aa5f69397e75e407066451cc9158accebee08c8531a76d04170c4f361",
+          "finding": "F038",
+          "sequence": 101,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:02.236040+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "0f4ced3fc9fae86d274094c74d09f2693d985bdb0e194aad52b5e6c4810933e5",
+          "finding": "F039",
+          "sequence": 102,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:02.438689+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "09f2e3dedfaa91ddf6149172ea6446af88864e99a5c06c4f110582bc48555be8",
+          "finding": "F040",
+          "sequence": 103,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:02.645129+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "32f0c1419b3923701caac6770348e452443b94c93c5ac57503c46957cc193896",
+          "finding": "F041",
+          "sequence": 104,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:02.837522+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "0bf276d6eebb271d87eb3c84e3148f44eead8daf86ed5ced5c248ad925caeb64",
+          "finding": "F042",
+          "sequence": 105,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:03.053142+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "1cfdc1bbdbdeae37420570305f21f2920fe222348639ee89b04bb2f67bede045",
+          "finding": "F043",
+          "sequence": 106,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:03.256620+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b58ff4cce6193cf88faa4960f88c90207ab6db85b179f1911d644326bcd95be9",
+          "finding": "F044",
+          "sequence": 107,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:03.459601+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "2ddbebfcfbbe2834f983cc6f85f69bd5c2f38209fdf5aba82d33cc94434656c6",
+          "finding": "F045",
+          "sequence": 108,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:03.665890+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "d75f4ed019709562a1fce973b9666de0ae81e90dd81159b23775c7f155fd29a8",
+          "finding": "F046",
+          "sequence": 109,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:03.878720+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b2143ecd7349c36a9ed6c221c4f52d37f3999977f4d1a2fb87745d0d8081ca27",
+          "finding": "F047",
+          "sequence": 110,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:04.080391+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b8c83a4899b0c17e61a712ce86f1139e59dbc723be7864e7f7e3950b484315a6",
+          "finding": "F048",
+          "sequence": 111,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:04.286149+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "f0548748a83d1768ccf16701907b3efd26434c83cb6fffc96bc07eb7e8c77c22",
+          "finding": "F049",
+          "sequence": 112,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:04.494421+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "995e89d31313d345b2dc0c5a6a967b14e66c516dfb6759645aab0d5ce251ff07",
+          "finding": "F050",
+          "sequence": 113,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:04.700305+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "aa4b15c44237c5778cfc189df2ff29c1e78d6c05a1377216bf2b82a3949ffcc8",
+          "finding": "F005",
+          "sequence": 114,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:04.913616+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "80d0f946f468aa28a61d462ee05c048e9b0a89069e33b0029e8c930e082f9f0e",
+          "finding": "F008",
+          "sequence": 115,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:05.119468+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b773f29959013494fb1fae613e97bc05d3511a53a319d4b81a0775d82eec8465",
+          "finding": "F021",
+          "sequence": 116,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:05.324236+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "8da0fae80db96a276ee834c648914a5ed6649fbb213aec1147453581325f59b1",
+          "finding": "F028",
+          "sequence": 117,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:05.529805+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "85c1d3e3a81b0bdcae70ca5ac12b0233bb9ba4f7bb962c1915432acd7909b4b1",
+          "finding": "F029",
+          "sequence": 118,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:05.734332+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "a0f11d5a75e1a66d720d1d5bcf45a994e7c217d481a8da7767c4d956fdd5d624",
+          "sequence": 119,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:15:05.941702+00:00",
+          "type": "advance"
+        },
+        {
+          "evidence_digest": "cdbb76dd0f3b7fd4460ed1f23588b08c238cc4dd4f1eb9cc8a4cc699ecc4cae3",
+          "sequence": 120,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:16:05.543665+00:00",
+          "type": "start_review"
+        },
+        {
+          "evidence_digest": "d8a8aee3945e31272cc8a5cb93e617463d571b4270ae2d21b4dc8c857fdbd300",
+          "sequence": 121,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:25.465213+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "05cd51e39499962f796b4ad43b840f586cbc9bbb9251b49bd1c5b6999a3df7da",
+          "sequence": 122,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:25.798497+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "90b5ca4c759469d0bdff32850acd805eb2e525ae70085f649842e017c69f78bd",
+          "sequence": 123,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:26.156704+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "1e0d93f5cf9abaadfc5c33a6e8c5213211bb3614ababaefb414e8be64a1085d9",
+          "sequence": 124,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:26.489281+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "2ea0b4620376f625eefd711359b01d155bbeb7258568c8f4eb59a65105084824",
+          "sequence": 125,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:26.811325+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "0c7ff5c2d32061fb478ed6dc3ea126d53d140785cd07cd7e43d3033ca5a9ee96",
+          "sequence": 126,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:27.148462+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "439b53dcfc55d3bf9ffcb3d0169cc66b0539a2d12a019c721e886a9f1a3b1c35",
+          "sequence": 127,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:27.466106+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "7e055142c691773409915bc6659843b50bb3aeb329b03d83563e5485f7d6a70f",
+          "sequence": 128,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:27.793022+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e31435f5f18fadc64bcd5bf2c89e44efc1c59fe8fff84d8f634ccf105eb52ae2",
+          "sequence": 129,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:28.135538+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "83fe4b2c317c7d51f8048ff6c8bdd7516709c824498779d5e7c8ce9460043d69",
+          "sequence": 130,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:28.479257+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "8d06ae329eb4e74f135e9076d76403dc801f52b2605fc3bb9ea4c9365da2741b",
+          "sequence": 131,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:28.824349+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "9bc0472b91113ece35ea1ecca2974903c9a192d046beaa5bec9b706774c8ab6d",
+          "sequence": 132,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:29.172599+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "b3af410c6dfa9111f4c5c498d095cdc00b22dc59ba6745d41a0748bbce73da27",
+          "sequence": 133,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:29.507284+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "e5825793dbdfe43df3d4aff829afd68fdc39a9c21e774425813531abec5eeec1",
+          "sequence": 134,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:29.843016+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "8876baa7156170c6c1133edcb8878511b0f176f14604b8bc489dd2939af8f093",
+          "sequence": 135,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:30.196463+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "0ce2f1b00aed0a9da56dcd3340a08dee54860634506863d861b0647d88c71885",
+          "sequence": 136,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:30.523586+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "0fd14b5d40ec0285aea30de3846ad531b46cb6d1927616339520a62c5716b47b",
+          "sequence": 137,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:30.855928+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "bb5d1083bebcc6d1740f9d3197fa00129c3a708392c0d45d6fdfac8e000195b3",
+          "sequence": 138,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:31.187653+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "7e7e667d3416f0efece9eb813f64961f045867e012df9695e6961e3887be246d",
+          "sequence": 139,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:31.509041+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "ab49734ce82a69aade6b7d4c138a28a474a85dff9b1d234bea5f5137888d20e7",
+          "sequence": 140,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:31.854912+00:00",
+          "type": "finding"
+        },
+        {
+          "checks": [
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed",
+            "passed"
+          ],
+          "evidence_digest": "81cd2c42b32daa4bb918e5e66847d30a38727b1c95d204457faadcdd4b234dca",
+          "passes": [
+            {
+              "record_digest": "4f0a04ada9e4ec5ee82cceba99dccee8794ae868b567668aaef7792b789306dd",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b8e5e7a28a61892620f6cce5cab2a5247a652104aaf6d13e6e4b7edb20e7ea93",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "28e17d7e432b878e55023f404e505954d294a05140d92d91b4b8cba94369cb16",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "782ff6c1664da2d40960b6825b1d7e9e52c813da39ea1939ed1f6650536fa103",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b83af3ceee42af785baf026a8cf1cccf1451d2b4f2876700d424ff60271a0256",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "6b8943b66593ab05e0cf89e0453552bf53e670d558fde459f0df341963a75aa8",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "f779a4c2fbd3d22e766d7d3877e99f64a24cd5dc048c4a2c8f946eb4182c29d5",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "90ad9266a31044ccdeeff6de251a3858395391720022f37ad08991000ae66d85",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "c9a77a5094880dc5126cb8ce68eaf4874d6a85e6a7c839d32dddf3f935b86d97",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "9f67059bd38548753dc8331a9ad253aa3d36d9d2bf9a68c1c42323c59016d9ed",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "27080d68585a75343390e13099082318c003b70284fcf3b294dc15d6f7265ab4",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b071b04472cb18d77453408e592a8f35c8c57603b492666746190ba0cdca76c3",
+              "worker_digest": null
+            }
+          ],
+          "sequence": 141,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:21:54.343937+00:00",
+          "type": "review_done"
+        },
+        {
+          "evidence_digest": "6756518cd25e2078db942d6482600b5743e2003f3abc48dc74ac34bf257c8963",
+          "finding": "F051",
+          "sequence": 142,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:11.022294+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "b8a77d107e176c4f167acd923365fa798cb5b183af74a41173cab3afc9cfc0da",
+          "finding": "F052",
+          "sequence": 143,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:11.250630+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "28ad0ce45a4f12d5bf9434707140844977dd92d0bd3fab3ce39f0be2d98719b4",
+          "finding": "F053",
+          "sequence": 144,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:11.470876+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "d88551765d1035cbc636d6ad99bdcdb52c22fabf21653b77a42743a40883c7af",
+          "finding": "F054",
+          "sequence": 145,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:11.692625+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "4916f239b374b7f7078fe430a1c49a3b71e9983e199d1fe0309f97722679ac8c",
+          "finding": "F055",
+          "sequence": 146,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:11.891721+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "da3995aaf01f5ef76e79f516bc077068a87e5a6c9827be0d256d61d192ca8bc7",
+          "finding": "F056",
+          "sequence": 147,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:12.098746+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "1c6a6b3d627c861975b7c9a272629f96e89e3b52a348e1b28a069cc354cba81a",
+          "finding": "F057",
+          "sequence": 148,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:12.302716+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "05a4b559f7e20fe82577e6d6559a83c9d77f7a7ac697ad3516c8ea6450eca485",
+          "finding": "F058",
+          "sequence": 149,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:12.506144+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "669096a75647c1d0c6dc48be6be19febfacbc3288b33966094e06e41d8a39604",
+          "finding": "F059",
+          "sequence": 150,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:12.715525+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "3bd2256c1d44dc857410959fcad585496ef8021484aed137f48aa25af0e5a706",
+          "finding": "F060",
+          "sequence": 151,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:12.918355+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "0f64f80f521e95d28a0796e7be8703d20976cd86bc94108d5c3e93618dc7d882",
+          "finding": "F061",
+          "sequence": 152,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:13.122839+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "d9ff143ba2fdaa4be67b01bf1afd49e36188d5d6228999cac7cab8412e990a13",
+          "finding": "F062",
+          "sequence": 153,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:13.334814+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "d024fff0a34a86dc268ac6cb18b05b1ca8539ef5f0c12f44f98c580e94623649",
+          "finding": "F063",
+          "sequence": 154,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:13.540655+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "263618639ce0d7d6f0dd5d913a1088e3ccef4fb82bfed372dc482b13402e59ed",
+          "finding": "F064",
+          "sequence": 155,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:13.776393+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "ceb2bf8420ec4cc5bd3d4a75ccd9962fa9edbb3d29af11f7bf1a994028d6d946",
+          "finding": "F065",
+          "sequence": 156,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:13.986521+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "632210eb06ab26b2ded185d965a1d4c8c8d8f84607d84dd459b668fe06ee227d",
+          "finding": "F066",
+          "sequence": 157,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:14.195252+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "c67d10027d305393eceafc002cdc3fed05d00f5ed44a18ad586f64fee576d0e1",
+          "finding": "F067",
+          "sequence": 158,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:14.407727+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "14546fbb1232aa47609e59b4799914a28d5279afeddcf0f9f7f5365b8bf86abe",
+          "finding": "F068",
+          "sequence": 159,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:14.638050+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "97047d582c269df869c38a3eb92f86ac5ea836770e86c408c401c1c96cd94e06",
+          "finding": "F069",
+          "sequence": 160,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:14.838390+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "ad0d31b75e18b156949bf1ecabbfb903fd1c2da062e601c28890e25c883d9e93",
+          "finding": "F070",
+          "sequence": 161,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:15.044729+00:00",
+          "type": "decision"
+        },
+        {
+          "evidence_digest": "e84f865ea6996a4e72acbfe378dddfb21c272daf13606d7dc1875936fe7da7c5",
+          "sequence": 162,
+          "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee",
+          "time": "2026-11-24T00:28:20.667215+00:00",
+          "type": "advance"
+        }
+      ],
+      "findings": [
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 37,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F001",
+          "observations": [
+            2
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 38,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F002",
+          "observations": [
+            3
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 39,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F003",
+          "observations": [
+            4
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 40,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F004",
+          "observations": [
+            5
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "open",
+              "sequence": 41,
+              "severity": "Medium",
+              "validation": "valid"
+            },
+            {
+              "disposition": "fixed",
+              "sequence": 114,
+              "severity": "Medium",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "fixed",
+          "id": "F005",
+          "observations": [
+            6,
+            14,
+            16,
+            86
+          ],
+          "severity": "Medium",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 42,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F006",
+          "observations": [
+            7
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 43,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F007",
+          "observations": [
+            8
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "open",
+              "sequence": 44,
+              "severity": "Low",
+              "validation": "valid"
+            },
+            {
+              "disposition": "fixed",
+              "sequence": 115,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "fixed",
+          "id": "F008",
+          "observations": [
+            9
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 45,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F009",
+          "observations": [
+            10,
+            15
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 46,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F010",
+          "observations": [
+            11
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 47,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F011",
+          "observations": [
+            12
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 48,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F012",
+          "observations": [
+            13
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "out_of_scope",
+              "sequence": 49,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "out_of_scope",
+          "id": "F013",
+          "observations": [
+            17
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 50,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F014",
+          "observations": [
+            18
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 51,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F015",
+          "observations": [
+            19
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 52,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F016",
+          "observations": [
+            20
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 53,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F017",
+          "observations": [
+            21
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 54,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F018",
+          "observations": [
+            22
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 55,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F019",
+          "observations": [
+            23
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "out_of_scope",
+              "sequence": 56,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "out_of_scope",
+          "id": "F020",
+          "observations": [
+            24
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "open",
+              "sequence": 57,
+              "severity": "Low",
+              "validation": "valid"
+            },
+            {
+              "disposition": "fixed",
+              "sequence": 116,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "fixed",
+          "id": "F021",
+          "observations": [
+            25
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 58,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F022",
+          "observations": [
+            26
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 59,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F023",
+          "observations": [
+            27
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 60,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F024",
+          "observations": [
+            28
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 61,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F025",
+          "observations": [
+            29
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 62,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F026",
+          "observations": [
+            30
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 63,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F027",
+          "observations": [
+            31
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "open",
+              "sequence": 64,
+              "severity": "Low",
+              "validation": "valid"
+            },
+            {
+              "disposition": "fixed",
+              "sequence": 117,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "fixed",
+          "id": "F028",
+          "observations": [
+            32
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "open",
+              "sequence": 65,
+              "severity": "Low",
+              "validation": "valid"
+            },
+            {
+              "disposition": "fixed",
+              "sequence": 118,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "fixed",
+          "id": "F029",
+          "observations": [
+            33
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 66,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F030",
+          "observations": [
+            34
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 67,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F031",
+          "observations": [
+            35
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 95,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F032",
+          "observations": [
+            72
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 96,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F033",
+          "observations": [
+            73
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 97,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F034",
+          "observations": [
+            74
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 98,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F035",
+          "observations": [
+            75
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 99,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F036",
+          "observations": [
+            76
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 100,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F037",
+          "observations": [
+            77
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 101,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F038",
+          "observations": [
+            78
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 102,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F039",
+          "observations": [
+            79
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 103,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F040",
+          "observations": [
+            80,
+            82
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 104,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F041",
+          "observations": [
+            81,
+            83
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 105,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F042",
+          "observations": [
+            84
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 106,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F043",
+          "observations": [
+            85
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 107,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F044",
+          "observations": [
+            87
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 108,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F045",
+          "observations": [
+            88
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 109,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F046",
+          "observations": [
+            89
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 110,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F047",
+          "observations": [
+            90
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 111,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F048",
+          "observations": [
+            91
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 112,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F049",
+          "observations": [
+            92
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 113,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F050",
+          "observations": [
+            93
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 142,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F051",
+          "observations": [
+            121
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "out_of_scope",
+              "sequence": 143,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "out_of_scope",
+          "id": "F052",
+          "observations": [
+            122
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "out_of_scope",
+              "sequence": 144,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "out_of_scope",
+          "id": "F053",
+          "observations": [
+            123
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 145,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F054",
+          "observations": [
+            124
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 146,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F055",
+          "observations": [
+            125
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 147,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F056",
+          "observations": [
+            126
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 148,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F057",
+          "observations": [
+            127
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 149,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F058",
+          "observations": [
+            128
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 150,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F059",
+          "observations": [
+            129
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 151,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F060",
+          "observations": [
+            130
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 152,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F061",
+          "observations": [
+            131
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 153,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F062",
+          "observations": [
+            132
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 154,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F063",
+          "observations": [
+            133
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 155,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F064",
+          "observations": [
+            134
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 156,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F065",
+          "observations": [
+            135
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 157,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F066",
+          "observations": [
+            136
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "out_of_scope",
+              "sequence": 158,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "out_of_scope",
+          "id": "F067",
+          "observations": [
+            137
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 159,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F068",
+          "observations": [
+            138
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 160,
+              "severity": "Low",
+              "validation": "invalid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F069",
+          "observations": [
+            139
+          ],
+          "severity": "Low",
+          "validation": "invalid"
+        },
+        {
+          "decisions": [
+            {
+              "disposition": "ignored",
+              "sequence": 161,
+              "severity": "Low",
+              "validation": "valid"
+            }
+          ],
+          "disposition": "ignored",
+          "id": "F070",
+          "observations": [
+            140
+          ],
+          "severity": "Low",
+          "validation": "valid"
+        }
+      ],
+      "fix_cycles": 1,
+      "history_digest": "e6d2b3e531f5b2818dae7d99343960197ff09660357e64ec81678323ab758dfb",
+      "id": "5811b9c73c134791a63b936cbfb67800",
+      "limits": {
+        "inner": 2,
+        "outer": 2
+      },
+      "loops": 2,
+      "outcome": "completed_with_exceptions",
+      "snapshot": "37f94fe4eb92c948ff9f7d8c17ee5b0fba0b29390f4eaaec040b955f7e0df5ee"
+    }
+  ],
+  "run": "e5d63bc7bf6045d5b5c9a59d978e3e3f",
+  "schema": 1,
+  "snapshot": "5c1f79998f7189d8f9a55a11bb1bdc29a3094bb575a15ce26a427b97522134ef",
+  "stage": "archive"
+}

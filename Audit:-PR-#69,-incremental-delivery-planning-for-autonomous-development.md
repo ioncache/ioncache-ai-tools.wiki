@@ -32,12 +32,15 @@ Implements issue #61: autonomous-development Prepare gains an incremental delive
 
 **Models requested per role:**
 
-| Role | Model | Effort |
-| --- | --- | --- |
-| Implementer, fixer, reviewers, adjudicator | claude-opus-5-5 | high |
-| Review owner (plans and records each review pass) | claude-sonnet-5-5 | high |
-| Preflight, prepare, commit, draft | claude-sonnet-5-5 | medium |
+| Stage | Roles | Model | Effort |
+| --- | --- | --- | --- |
+| Planning and design | Prepare phase in the launching session, before the run; plan approved by a human | claude-opus-5-5 (the session's model) | session default |
+| Implementation and fixes | Implementer, fixer | claude-opus-5-5 | high |
+| Review and judgment | Category reviewers, adjudicator | claude-opus-5-5 | high |
+| Review coordination | Review owner (plans each review pass and records results) | claude-sonnet-5-5 | high |
+| Setup and delivery | Host checks (preflight), worktree and branch setup (prepare), commit, draft PR | claude-sonnet-5-5 | medium |
 
+- Setup and delivery roles do mechanical checks and git or GitHub operations; they make no design decisions.
 - These are the models requested. Most workers could not observe which model actually ran, so actual identities are not inferred from the request.
 
 ## What was verified

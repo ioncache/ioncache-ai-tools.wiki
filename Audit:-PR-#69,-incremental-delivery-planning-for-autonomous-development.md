@@ -89,6 +89,8 @@ Real problems found and corrected in this PR.
 
 </details>
 
+---
+
 #### Finding 8: Authorization reuse scope wording diverges in workflows doc
 
 **Confirmed, fixed** · low impact · Design coherence · found in: First review
@@ -108,6 +110,8 @@ Real problems found and corrected in this PR.
 - Then: Confirmed, fixed. docs/workflows.md:96-99 now reads 'Explicit authorization already given for the plan, its models, bounded execution and publication needs no separate trial approval or trial budget; see step 6 of the skill', the same scope as SKILL.md:48-50 (step 6) and equivalent to README.md:207-208 ('plan, models, limits and publication'). The relative link ../skills/autonomous-development/SKILL.md resolves from docs/. Step 6 still routes choices outside the authorization to actual resolution, so no permission is broadened.
 
 </details>
+
+---
 
 #### Finding 21: Planning lookup working directory module shadowing
 
@@ -129,6 +133,8 @@ Real problems found and corrected in this PR.
 
 </details>
 
+---
+
 #### Finding 28: Planning lookup embedded project and path normalization untested
 
 **Confirmed, fixed** · low impact · Unit tests · found in: First review
@@ -148,6 +154,8 @@ Real problems found and corrected in this PR.
 - Then: Confirmed, fixed. test_incremental_planning_lookup_matches_embedded_project_through_a_symlink (lines 429-439) writes a global Claude settings file with projects keyed by the resolved project path, runs the documented lookup through a symlink and asserts (0, 'false'), then flips the override and asserts 'true'. Without .resolve() the key misses and the first assertion gets 'true'; if embedded overrides stopped applying, the same assertion fails. unit-tests and test-coverage reviewers (and the fixer) observed the .resolve() mutation failing. Embedded coverage exercises the Claude global file only; other hosts share the same synchronize code path (fixer-disclosed limitation, not a gap in the done_when).
 
 </details>
+
+---
 
 #### Finding 29: Planning lookup install path with spaces untested
 
@@ -190,6 +198,8 @@ These predate this change. They are listed here so they are not lost.
 
 </details>
 
+---
+
 #### Finding 52: Planning lookup embedded key resolution versus hook working directory
 
 **Confirmed, outside this PR** · low impact · Correctness · found in: Second review
@@ -206,6 +216,8 @@ These predate this change. They are listed here so they are not lost.
 - Initial decision: Confirmed, outside this PR. Genuine duplicate of settled F013 (lookup-embedded-project-key-resolution): same trigger (resolved lookup argument vs hook-time feature_settings using data['cwd'] unresolved), same behavior and consequence. The reviewer supplies no new evidence; plugin_config.main and review_options already resolve. Merged into F013's out_of_scope disposition.
 
 </details>
+
+---
 
 #### Finding 53: Mixed version writer drops new planning opt out
 
@@ -224,6 +236,8 @@ These predate this change. They are listed here so they are not lost.
 
 </details>
 
+---
+
 #### Finding 56: Doc mixed version writer caveat scoped to review controls
 
 **Confirmed, no change needed** · low impact · Documentation · found in: Second review
@@ -241,6 +255,8 @@ These predate this change. They are listed here so they are not lost.
 
 </details>
 
+---
+
 #### Finding 13: Lookup embedded project key resolution
 
 **Confirmed, outside this PR** · low impact · Integration · found in: First review
@@ -257,6 +273,8 @@ These predate this change. They are listed here so they are not lost.
 - Initial decision: Confirmed, outside this PR. The lookup keys embedded overrides by the resolved project path while hook-time feature_settings uses the host cwd unchanged; this cross-consumer difference pre-exists (plugin_config main and review_options use resolved paths too) and the new lookup follows the established explicit-command precedent. Trigger requires unusual configuration with no evidence hosts supply unresolved cwds for symlinked projects. Not introduced by this change and low value.
 
 </details>
+
+---
 
 #### Finding 67: Contract cross PR edge rule documented without message assertion
 
@@ -295,6 +313,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 51: Planning self check repeated literals
 
 **Confirmed, no change needed** · low impact · Code complexity · found in: Second review
@@ -310,6 +330,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Accurate but style-only: each of the three new tests assigns name = 'autonomous-development-incremental-planning' and the staged test repeats the read-bytes snapshot comprehension, which is an existing file convention. No incorrect behavior, contract or concrete maintenance consequence beyond a trivial rename edit. The snapshot-comprehension part is the same observation settled as F001; the literal repetition adds nothing substantive.
 
 </details>
+
+---
 
 #### Finding 6: Planning cross PR evidence attributed to prepare section
 
@@ -327,6 +349,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 43: Workflows resume implied deferred record
 
 **Confirmed, no change needed** · low impact · Correctness · found in: Check of the fixes
@@ -342,6 +366,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. The two sentences at docs/workflows.md:94-96 can be read as implying a deferred resume record, while development_jobs.CAPABILITIES has no resume capability. The sentence also reads naturally as scoped to the recorded capabilities, and the preceding clause states precisely that no execution step establishes resume, which is the accurate coverage limit the issue requires. User-facing doc, not agent-loaded; no mistaken action follows (a reader who finds no resume record already knows resume is unestablished). Not material under the documentation policy.
 
 </details>
+
+---
 
 #### Finding 54: Capability step mapping restated across user docs
 
@@ -359,6 +385,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 9: Authorization record location unspecified
 
 **Confirmed, no change needed** · low impact · Design coherence, Documentation · found in: First review
@@ -374,6 +402,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. The two observations share trigger and text (SKILL.md step 6 / CONTRACT.md 'record it against the identity' without naming a separate record) and are a genuine duplicate; they differ only in assessment. The text is accurate: passing the identity to init --approved is the record the controller keeps (state['approval']), and the wording follows the issue verbatim. The design-coherence consequence (an agent edits approved snapshots and loops on revalidation) is an unestablished chain: CONTRACT.md says content outside the authorization needs new approval and init enforces the exact identity. No concrete mistaken action is established, so None under documentation materiality; an optional clarification (e.g. 'the init --approved identity is the record; disclose the reused authorization in the launch update') would be harmless but is not required.
 
 </details>
+
+---
 
 #### Finding 40: Skill execute duplicated capability ownership mapping
 
@@ -391,6 +421,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 57: Readme execution capability paragraph detail
 
 **Confirmed, no change needed** · low impact · Documentation · found in: Second review
@@ -406,6 +438,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Accurate presentation observation: the README paragraph names internal components and has one unwrapped long line (README.md:207). The statements are correct against WORKERS.md and development_run.py, and they are the required replacement for the obsolete 'not yet live-host qualified' disclaimer. Line wrapping and component naming are style; no mistaken action follows. The duplication aspect is covered by F054.
 
 </details>
+
+---
 
 #### Finding 14: Planning guide context cost
 
@@ -423,6 +457,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 45: Planning lookup tests subprocess cost
 
 **Confirmed, no change needed** · low impact · Performance · found in: Check of the fixes
@@ -438,6 +474,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Accurate: five added subprocess launches; measured 0.6-0.9s for all three lookup tests. The subprocess is the point of the tests (exercise the documented shell command's quoting, normalization and isolation end to end), bounded and constant. No worthwhile correction.
 
 </details>
+
+---
 
 #### Finding 47: Capability attribution prose size
 
@@ -455,6 +493,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 25: Incremental planning lookup bytecode flag unasserted
 
 **Confirmed, no change needed** · low impact · Test coverage · found in: First review
@@ -470,6 +510,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. The gap is real (setUp sets PYTHONDONTWRITEBYTECODE=1 and assertions scan only the temp root), but the read-only contract in the issue and docs concerns settings files; bytecode caches in the plugin's own hooks/scripts are outside it and the hooks already import those modules. No contract regression an assertion would protect.
 
 </details>
+
+---
 
 #### Finding 26: Trial approval wording regression guard
 
@@ -487,6 +529,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 27: Incremental planning opt out hook assertions nondiscriminating
 
 **Confirmed, no change needed** · low impact · Test coverage · found in: First review
@@ -502,6 +546,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Accurate: the pkill-deny and review-code assertions do not depend on the setting because nothing reads it; the discriminating assertions are the synchronize membership checks. Redundancy only, no missed regression.
 
 </details>
+
+---
 
 #### Finding 48: Doc capability attribution wording no assertion
 
@@ -519,6 +565,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 66: Lookup missing catalog entry branch untested
 
 **Confirmed, no change needed** · low impact · Test coverage · found in: Second review
@@ -534,6 +582,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Genuine duplicate of settled F031 (planning-lookup-catalog-missing-name-branch): same unasserted false branch, same unreachable trigger under supported installs, same safe-direction consequence. Merged into F031.
 
 </details>
+
+---
 
 #### Finding 30: Planning opt out independence assertions indirect
 
@@ -551,6 +601,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 31: Planning lookup catalog missing name branch
 
 **Confirmed, no change needed** · low impact · Unit tests · found in: First review
@@ -566,6 +618,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. The false branch is unreachable under supported installs because the catalog ships with the same plugin root as SKILL.md, and the test asserts the catalog entry exists. Extreme-edge-case exclusion with recorded rationale.
 
 </details>
+
+---
 
 #### Finding 38: Planning lookup working directory module check depends on eager tomllib import
 
@@ -583,6 +637,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 39: Symlink test true case not discriminating
 
 **Confirmed, no change needed** · low impact · Unit tests · found in: Check of the fixes
@@ -599,6 +655,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 
 </details>
 
+---
+
 #### Finding 68: Lookup bytecode write unprotected
 
 **Confirmed, no change needed** · low impact · Unit tests · found in: Second review
@@ -614,6 +672,8 @@ True statements the adjudicator judged not worth changing, with the reason.
 - Initial decision: Confirmed, no change needed. Mutation observation reproduced: in a /tmp copy, changing 'python3 -I -B -c' to 'python3 -I -c' left the three incremental_planning tests passing and created hooks/scripts/__pycache__ in the copied plugin root; the unmutated copy created none. The cause is real new detail since F025 (-I implies -E, so the inherited PYTHONDONTWRITEBYTECODE no longer suppresses writes). It does not contradict F025's premise, though: the read-only contract in SKILL.md ('reads ... settings without writing them') and docs/configuration.md ('no settings file is written') concerns settings files, and the bytecode a -B regression would write is the same plugin_config .pyc already written into the plugin's hooks/scripts by every hook (hooks.json runs python3 guidance.py without -B and guidance.py imports plugin_config) and by CI's self-check run (validate.yml sets no PYTHONDONTWRITEBYTECODE). The path is gitignored and the worktree already contains hooks/scripts/__pycache__/plugin_config.cpython-315.pyc. An assertion would protect no observable contract, so the reviewer's Act is not adopted. Merged into settled F025.
 
 </details>
+
+---
 
 #### Finding 70: Prose guidance keyword tests
 
@@ -651,6 +711,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 49: Planning lookup isolation flag blocks lookup
 
 **Rejected, not a defect** · low impact · Autonomous continuation · found in: Check of the fixes
@@ -664,6 +726,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected: -I cannot remove a dependency the lookup needs (stdlib-only imports, explicit path insert), and any nonzero exit still takes the documented unavailable-then-baseline path (SKILL.md:102-105) that grants or denies nothing, so no unrecoverable state. The flag removes a cwd-shadowing failure mode. Python < 3.11 lacks tomllib with or without -I (pre-existing).
 
 </details>
+
+---
 
 #### Finding 50: Capability attribution creates unmet obligation
 
@@ -679,6 +743,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 60: Planning ask could stall prepare
 
 **Rejected, not a defect** · low impact · Autonomous continuation · found in: Second review
@@ -692,6 +758,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected, confirmed: PLANNING.md:18-20 states the questions are to investigate and answer, 'not mandatory prompts to the human', asking only when missing information materially changes the choice, matching issue #61 line 142. The unresolved-decision row (PLANNING.md:323) says to record provisional assumptions and continue authorized design. Prepare is the direct-user, pre-approval phase, and genuine user input must remain reachable. No stop is created.
 
 </details>
+
+---
 
 #### Finding 61: Lookup unrunnable host
 
@@ -707,6 +775,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 62: Authorization reuse and trial removal continuation
 
 **Rejected, not a defect** · low impact · Autonomous continuation · found in: Second review
@@ -720,6 +790,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Confirmation, not a defect. A grep of the candidate docs finds 'trial' only in the corrected 'no separate trial approval' sentences (README.md:208, docs/workflows.md:97-98, SKILL.md:201, RECOVERY.md:117, PLANNING.md:325, copilot-instructions.md:146) and the unchanged review-orchestration status lines already settled out of scope as F020.
 
 </details>
+
+---
 
 #### Finding 2: Planning lookup embedded command structure
 
@@ -735,6 +807,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 33: Self check planning lookup test structure
 
 **Rejected, not a defect** · low impact · Code complexity · found in: Check of the fixes
@@ -748,6 +822,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Reviewer itself rejects the candidate. Verified: planning_lookup gained two defaulted parameters (plugin=ROOT, project=None) whose defaults keep all 11 existing no-argument call sites unchanged; the two new tests (lines 429-457) are short and flat. No behavior, contract or concrete maintenance consequence; any split or constant extraction would be style only.
 
 </details>
+
+---
 
 #### Finding 3: Scenario label comments
 
@@ -763,6 +839,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 4: Planning lookup docstring exactly
 
 **Rejected, not a defect** · low impact · Comments · found in: First review
@@ -776,6 +854,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. 'Exactly as Prepare does' is materially accurate: the helper runs the single documented block after substituting the same placeholders SKILL.md tells Prepare to fill. cwd differs (temp root), which does not change what the docstring claims about the command. No consequential inaccuracy.
 
 </details>
+
+---
 
 #### Finding 34: Self check embedded override keying comment
 
@@ -791,6 +871,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 35: Self check unquoted argument comment
 
 **Rejected, not a defect** · low impact · Comments · found in: Check of the fixes
@@ -804,6 +886,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Comment at line 447 is accurate: setUp creates an unconfigured self.root/'project' (line 33), so word-splitting '<root>/project with spaces' would pass '<root>/project' as argv[2] and print true instead of false. Reviewers' mutation runs (unit-tests, test-coverage) confirm that unquoting only the project argument fails with 'true'.
 
 </details>
+
+---
 
 #### Finding 36: Self check planted stdlib module comment
 
@@ -819,6 +903,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 37: Planning lookup docstring after signature change
 
 **Rejected, not a defect** · low impact · Comments · found in: Check of the fixes
@@ -832,6 +918,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. The docstring 'Runs the documented incremental-planning lookup exactly as Prepare does' remains true: the helper still extracts the single documented sh block and substitutes the two placeholders Prepare fills; the new parameters only choose those values.
 
 </details>
+
+---
 
 #### Finding 7: Incremental planning lookup diverges from runtime settings
 
@@ -847,6 +935,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 10: Inline settings lookup versus script helper
 
 **Rejected, not a defect** · low impact · Design coherence · found in: First review
@@ -860,6 +950,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected by the reviewer and confirmed: the inline lookup follows the scripts/review_options.py read-only synchronize pattern, the issue asks for a documented lookup and no new CLI surface, and the self-check executes the documented block so doc/test drift is caught.
 
 </details>
+
+---
 
 #### Finding 11: Execution examples in planning guide
 
@@ -875,6 +967,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 12: Optout convention conformance
 
 **Rejected, not a defect** · low impact · Design coherence · found in: First review
@@ -888,6 +982,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Conformance confirmation, not a defect: key shipped true in config/defaults.json, documented in docs/configuration.md and README, covered by the executed test that also checks unrelated features stay enabled.
 
 </details>
+
+---
 
 #### Finding 42: Workflows offline limit list drops worker identities
 
@@ -903,6 +999,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 55: Contract planning records not gated by opt out
 
 **Rejected, not a defect** · low impact · Design coherence · found in: Second review
@@ -916,6 +1014,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected, confirmed: CONTRACT.md 'Planning records' maps PLANNING.md records onto existing schema-1 fields and restates rules that already held at base (cross-PR task edges need the PR edge was at base CONTRACT.md:82; approved manifests are never rewritten; schema 1 has no optional tasks). The mapping is inert when no planning records exist, and the issue places this mapping in CONTRACT.md (proposed change 2). Disabling the guide still restores baseline step 4 without new obligations.
 
 </details>
+
+---
 
 #### Finding 41: Independent review record stays deferred after acceptance
 
@@ -931,6 +1031,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 44: Planning lookup isolation flag and new tests
 
 **Rejected, not a defect** · low impact · Integration · found in: Check of the fixes
@@ -944,6 +1046,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected regression hypothesis, verified: -I removes the cwd entry, user site and PYTHON* variables, but plugin_config imports only stdlib (plugin_config.py:1-11), the lookup inserts hooks/scripts explicitly (SKILL.md:87), and HOME/CODEX_HOME/COPILOT_HOME are read via os.environ, unaffected by -I. The tests extract and execute the single documented block. Executed: 3 lookup tests pass; several reviewers report the full 37-test module passing.
 
 </details>
+
+---
 
 #### Finding 15: Incremental planning lookup cost
 
@@ -959,6 +1063,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 46: Planning lookup isolated mode flag
 
 **Rejected, not a defect** · low impact · Performance · found in: Check of the fixes
@@ -972,6 +1078,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. No regression: -I adds no I/O or work and skips user-site processing; one lookup per planning pass.
 
 </details>
+
+---
 
 #### Finding 58: Defaults catalog key per hook parse
 
@@ -987,6 +1095,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 59: Settled guidance and lookup costs unchanged
 
 **Rejected, not a defect** · low impact · Performance · found in: Second review
@@ -1000,6 +1110,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Not a new finding: a reconfirmation of settled F014, F015, F045, F046 and F047 with no contradicting evidence. The snapshot is the same post-fix tree those decisions assessed.
 
 </details>
+
+---
 
 #### Finding 16: Planning lookup error paths
 
@@ -1015,6 +1127,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 17: Child issue context copying
 
 **Rejected, not a defect** · low impact · Privacy · found in: First review
@@ -1028,6 +1142,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. PLANNING.md pairs the child-issue self-sufficiency rule with publication only when authorized, within selected repository/destination/visibility, and never copying private reference material into public issues, as the issue requires.
 
 </details>
+
+---
 
 #### Finding 18: Authorization recording
 
@@ -1043,6 +1159,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 22: Authorization reuse without repeated hash
 
 **Rejected, not a defect** · low impact · Security · found in: First review
@@ -1056,6 +1174,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. This is the behavior issue #61 explicitly requires; the text limits reuse to explicit authorization for this content, requires new approval for content outside it, keeps approval distinct from native permission, and init still enforces the exact identity.
 
 </details>
+
+---
 
 #### Finding 23: Self check executes doc extracted shell
 
@@ -1071,6 +1191,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 24: Lookup failure fallback fails closed
 
 **Rejected, not a defect** · low impact · Security · found in: First review
@@ -1084,6 +1206,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. On unreadable settings the lookup exits nonzero with empty stdout and writes nothing; documented response is baseline planning with no permission change. Test asserts this. No defect.
 
 </details>
+
+---
 
 #### Finding 32: Planning lookup double quoted path shell expansion
 
@@ -1099,6 +1223,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 63: Lookup follows project controlled settings symlinks
 
 **Rejected, not a defect** · low impact · Security · found in: Second review
@@ -1112,6 +1238,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Rejected, confirmed: read_settings only parses the target; settings() accepts only catalog-named booleans; the lookup prints a single true/false that selects guidance; persist=False performs no write. Hooks already read the same project settings paths. No consequence crosses a trust boundary.
 
 </details>
+
+---
 
 #### Finding 64: Lookup failure traceback discloses paths
 
@@ -1127,6 +1255,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 
 </details>
 
+---
+
 #### Finding 65: Incremental planning lookup coverage discriminating
 
 **Rejected, not a defect** · low impact · Test coverage · found in: Second review
@@ -1140,6 +1270,8 @@ Claims that were wrong, duplicates of other findings, or reviewers recording som
 - Initial decision: Rejected, not a defect. Confirmation that the lookup tests kill the resolve/strict/persist/-I/quoting mutants; not a gap. Consistent with settled F028, F029, F038, F039 and with the unit-tests report's settled_reconciliation. The one undetected mutant (-B) is assessed as F068.
 
 </details>
+
+---
 
 #### Finding 69: Lookup equivalent mutants
 

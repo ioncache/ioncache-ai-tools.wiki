@@ -49,8 +49,8 @@ Implements issue #61: autonomous-development Prepare gains an incremental delive
 | Development run and workflow self-checks | Passed (implementer) |
 | Mutation tests on the new settings lookup | Removing path resolution, argument quoting or isolated mode each makes a test fail |
 | Em-dash scan and release check | Passed |
-| Full pytest suite after the final rebase | 731 tests passed |
-| Workflow self-check and release check after the final rebase | Passed |
+| Full pytest suite after the final rebase | 731 tests passed (run by hand after the run stopped) |
+| Workflow self-check and release check after the final rebase | Passed (run by hand after the run stopped) |
 
 - Not verified by the run: the text merged while resolving conflicts in the rebase onto #70 (see Known gaps).
 

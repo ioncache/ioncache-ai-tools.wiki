@@ -21,11 +21,38 @@ Implements issue #61: autonomous-development Prepare gains an incremental delive
 
 ## How it was reviewed
 
-Two full review loops over all twelve enabled categories (security, code complexity, comments, unit tests, documentation, design coherence, correctness, integration, privacy, performance, test coverage and the project autonomous-continuation rule), each followed by independent adjudication, plus one focused review of the single fix cycle. Reviewers, adjudicators, implementer and fixer used claude-opus-5-5 at high effort; preflight, prepare, commit, draft and review ownership used claude-sonnet-5-5. Actual model identities were reported as unavailable by most workers and are not inferred from selection.
+| Pass | What ran | Result |
+| --- | --- | --- |
+| First review | 12 category reviewers on the full change, then one adjudicator | 31 findings assessed: 5 to fix, 26 no action |
+| Fix cycle | One fixer applied the 5 corrections | All 5 applied, checks passed |
+| Check of the fixes | 12 category reviewers on the fixer's changes only, then one adjudicator | 19 findings assessed: none to fix |
+| Second review | 12 category reviewers on the full change again, then one adjudicator | 20 findings assessed: none to fix |
+
+**Review categories (12):** security, code complexity, comments, unit tests, documentation, design coherence, correctness, integration, privacy, performance, test coverage, and the project's autonomous-continuation rule.
+
+**Models requested per role:**
+
+| Role | Model | Effort |
+| --- | --- | --- |
+| Implementer, fixer, reviewers, adjudicator | claude-opus-5-5 | high |
+| Review owner (plans and records each review pass) | claude-sonnet-5-5 | high |
+| Preflight, prepare, commit, draft | claude-sonnet-5-5 | medium |
+
+- These are the models requested. Most workers could not observe which model actually ran, so actual identities are not inferred from the request.
 
 ## What was verified
 
-Loop 1 adjudicated 31 assessed findings: five Act corrections (one Medium, four Low) were applied in one fix cycle and verified fixed; the focused review of the fix found no actionable issue; loop 2 found no actionable issue. Implementer and fixer ran the approved checks (plugin configuration self-check, development run and workflow self-checks, em-dash scan, release check), and mutation runs confirmed the new lookup tests detect removal of path resolution, argument quoting and isolated mode. After two later rebases the full pytest suite (731 tests), the workflow self-check and the release check passed on the final branch.
+| Check | Result |
+| --- | --- |
+| Fixes from the first review | 5 of 5 confirmed fixed by the check of the fixes |
+| Plugin configuration self-check | Passed (implementer and fixer) |
+| Development run and workflow self-checks | Passed (implementer) |
+| Mutation tests on the new settings lookup | Removing path resolution, argument quoting or isolated mode each makes a test fail |
+| Em-dash scan and release check | Passed |
+| Full pytest suite after the final rebase | 731 tests passed |
+| Workflow self-check and release check after the final rebase | Passed |
+
+- Not verified by the run: the text merged while resolving conflicts in the rebase onto #70 (see Known gaps).
 
 ## Known gaps
 

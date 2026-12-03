@@ -1,20 +1,21 @@
-Pull request: [#147](https://github.com/ioncache/ioncache-ai-tools/pull/147) &#183; Issue: [#132](https://github.com/ioncache/ioncache-ai-tools/issues/132), [#102](https://github.com/ioncache/ioncache-ai-tools/issues/102) &#183; Published 2026-12-03 as an initial audit
+Pull request: [#147](https://github.com/ioncache/ioncache-ai-tools/pull/147) &#183; Issue: [#132](https://github.com/ioncache/ioncache-ai-tools/issues/132), [#102](https://github.com/ioncache/ioncache-ai-tools/issues/102) &#183; Published 2026-12-03 as an incomplete audit
 
 ## Outcome
 
-Initial audit of the documentation-only PR 97 evaluation-evidence definition for issue 132. The verified implementation is published as draft PR 147. It adds a sanitized historical definition, revision identities, exposed calibration examples and a link from the evaluation guide. Raw records, reserved membership and expected judgments remain private. Independent review of this new documentation has not started; this audit is not acceptance, readiness or a model-quality result.
+Incomplete process audit for the documentation-only PR 97 evaluation-evidence definition in PR 147. The published documentation remains unchanged. Independent review did not reach acceptance: six ledger candidates remain pending, assessment handoffs are incomplete and two source-coverage gaps remain open. The PR is currently open and non-draft following a separate readiness change; that observed GitHub state does not establish this run's acceptance. This audit supersedes the initial audit without approving the change or claiming a completed evaluation.
 
-Review status: not started. Review has not started. Implementation checks are not independent review acceptance.
+Review status: incomplete. Review acceptance was not obtained. Recorded fixes and checks concern attempted-review snapshots, which may contain private, uncommitted changes. They do not establish that corrections were published.
 
 This audit does not establish accepted-final evidence or authorize readiness.
 
 | Result | Findings | Meaning |
 | --- | --- | --- |
-| Fixed | 0 | Confirmed problems with verified corrections |
+| Fixed in attempted review only | 0 | Recorded corrections; publication is not established by review results |
 | Real but not fixed here | 0 | Confirmed problems without a verified correction here |
 | Accurate with no change needed | 0 | Confirmed observations explicitly left unchanged |
 | Rejected | 0 | Claims judged not to be defects |
-| **Total** | **0** | Available recorded findings only |
+| Unresolved | 6 | Validity has not been established |
+| **Total** | **6** | Available recorded findings only |
 
 ### How to read each finding
 
@@ -27,13 +28,13 @@ This audit does not establish accepted-final evidence or authorize readiness.
 
 | Pass | What ran | Result |
 | --- | --- | --- |
-| No review recorded | Unavailable | No coverage inferred |
+| First review | Review started; completion not recorded | Incomplete |
 
 Review categories: Not recorded.
 
 | Review notes | Details |
 | --- | --- |
-| Supplied account | The implementation report records reconciliation of historical feedback and retained review artifacts, source-content correspondence, supported rejections and explicit uncertainties. This audit inspected the published documentation, prior implementation/check/commit/draft receipts, approved input identities and current local and remote publication state. It did not repeat historical discovery, independently re-score the private corpus or execute historical target code. Historical PR 97 findings are subjects of the documentation, not findings from a review of this PR. No current-run review ledger exists at this initial stage. |
+| Supplied account | This audit reads the approved inputs, retained initial publication, blocked review-owner and draft-status reports, original ledger candidate metadata, the verification receipt and current publication state. It does not adjudicate candidates, repeat historical discovery, rescore private cases or repair the executing plugin. The review owner reports eleven retained independent assessments, ten successful bindings, one missing public-presentation judgment and a partial integration assessment that prevents final materialization. Security and integration retain source-comparison gaps. The ledger contains no final decisions or recorded fixes. Candidate descriptions below are disclosure-limited, unresolved proposals, not confirmed defects. |
 
 | Stage | Roles | Model | Effort |
 | --- | --- | --- | --- |
@@ -50,13 +51,14 @@ Review categories: Not recorded.
 
 | Check | Result |
 | --- | --- |
-| Documentation whitespace | Passed in the retained implementation check receipt; the commit worker also reports passing checks after the content-preserving commit. (Implementation check helper; subsequent commit-worker verification) |
-| Evaluation-definition JSON parsing | Passed in the retained implementation check receipt. Parsing establishes readable JSON, not the truth or completeness of historical judgments. (Implementation check helper) |
-| No tracked changes outside documentation | Passed in the retained implementation check receipt. The published delta contains three documentation files; the audit worker observed a clean owned worktree. (Implementation check helper; commit, draft and audit workers) |
-| Published revision | The local HEAD, owned remote branch and open draft PR head match the committed documentation revision. (Audit worker using Git and GitHub readback) |
-| Independent review of this documentation | Not started. Implementation checks and publication are not independent review acceptance. (Not yet assigned) |
+| Documentation whitespace | Passed in the retained review-owner check receipt at the unchanged published snapshot. Exit zero with empty, untruncated output. (Approved check helper, observed by the review owner; receipt inspected by audit worker) |
+| Evaluation-definition JSON parsing | Passed in the same retained receipt. This establishes readable JSON, not the truth or completeness of its evidence. (Approved check helper; receipt inspected by audit worker) |
+| No tracked changes outside documentation | Passed in the retained receipt. The audit worker also observed a clean owned worktree. (Approved check helper; current Git status readback by audit worker) |
+| Published revision | Local HEAD, the owned remote branch and the open PR head match. No attempted correction is present in the clean worktree. (Audit worker using Git and GitHub readback) |
+| Independent semantic acceptance | Incomplete. Six pending candidates, unusable or partial assessment handoffs and two source-coverage gaps remain. No final merge judgment or accepted correction was produced. (Retained blocked review-owner report and original ledger) |
+| PR reporting state | The separate draft-status worker could not update a PR that was already non-draft. The existing Known issues not fixed here section still says zero awaiting assessment; the retained review ledger instead contains six pending candidates. This audit preserves that section because it owns only the audit links. (Retained draft-status report and current GitHub readback) |
 
-Not verified: Independent semantic acceptance of the new documentation, final publication verification and readiness remain later assignments. No historical target tests, dependency installation or live finding-quality evaluation was performed. Historical native premises, absent artifacts, backend identity and hidden context remain limitations. Future evaluation budget, quality thresholds, false-positive tolerance and runtime/cost targets are undecided.
+Not verified: No accepted final semantic review, completed source-gap supplements, final publication-verification assignment or run-authorized readiness transition is established. No historical target tests, dependency installation or live finding-quality evaluation was performed. Historical native premises and absent artifacts remain limitations. Future evaluation budget, quality thresholds, false-positive tolerance and runtime/cost targets remain undecided.
 
 ## Known gaps
 
@@ -67,16 +69,18 @@ Not verified: Independent semantic acceptance of the new documentation, final pu
 - An empty regression list means no relationship was supplied, not no regressions.
 - Selected models are requests, not observations; null actual identities remain unknown.
 - Native model observations are supplied evidence, not independently authenticated.
-- This initial audit records review\_status not\_started. Empty finding and regression lists do not establish that the documentation or historical plugin has no defects.
-- Historical feedback assessments, completed run labels, source hashes and structural checks are not proof of semantic completeness or an aggregate miss rate.
+- The review is incomplete, not clean or accepted. Six pending ledger entries are not six confirmed defects, and zero recorded fixes does not establish that no fix is needed.
+- The run's cumulative reporting view retains an inventory gap. The audit helper can read the original ledger's six pending entries, but this does not repair the missing accepted assessment handoff or the PR's stale zero-pending text.
+- The review owner's security and integration source-coverage gaps remain open. This publication does not perform those missing comparisons.
+- Historical feedback assessments, completed run labels, hashes and structural checks do not prove semantic completeness or an aggregate miss rate.
 - The public definition alone is insufficient for scoring. Missing private evidence makes an affected comparison unavailable, not a pass.
-- No assessed unresolved material findings are recorded for this development PR yet; counted-only and awaiting-assessment counts are zero. This preserves the draft's known-issues disclosure, not a clean-review verdict.
-- The approved policy uses native configured defaults. Actual model and effort identities were not exposed to this worker; no model ranking, price comparison or identity inference is claimed.
-- Audit publication authorizes only the reviewed narrative and selected process evidence, not private records, transcripts, reserved answers, issue closure, review approval or merging.
+- No follow-up issue receipt is recorded for these unassessed candidates. Existing issue links describe the approved work, not newly filed defect tickets.
+- Configured model requests remain separate from observations. This audit worker's actual model and effort were unavailable; no model ranking, price comparison or identity inference is claimed.
+- PR readiness changed outside this bounded audit operation. The audit changes neither readiness nor the existing known-issues text, and it does not close either issue, approve or merge the PR.
 
-## Fixed (0)
+## Corrections recorded in attempted review (0)
 
-Real problems found and corrected in this PR.
+These results concern attempted review snapshots, not confirmed published corrections.
 
 ## Real problems not fixed in this PR (0)
 
@@ -94,6 +98,116 @@ Claims judged not to be defects, including rejected duplicates.
 
 </details>
 
+## Unresolved findings (6)
+
+Claims whose validity has not been established.
+
+#### Finding 2: Revision matched case attribution
+
+**Not yet assessed** &#183; medium impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** A correctness candidate questions whether the case-to-run attribution satisfies the evidence-definition requirements. Private case identities and expected results are withheld.
+
+**Why:** Unresolved: the collected assessment lacks a required independent public-presentation judgment, and the ledger contains no accepted decision.
+
+**Where:** `docs/evaluations/pr-97-cases.json`; `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
+---
+
+#### Finding 1: Public private exposure boundary
+
+**Not yet assessed** &#183; low impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** A documentation candidate questions whether the public explanation preserves the intended separation of future design and evaluation inputs. Specific private membership and expected judgments are withheld.
+
+**Why:** Unresolved: the ledger records a pending candidate, not an accepted disclosure defect.
+
+**Where:** `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
+---
+
+#### Finding 3: Public private evidence handoff
+
+**Not yet assessed** &#183; low impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** An integration observation concerns the boundary between the public definition and private evidence needed for scoring.
+
+**Why:** Unresolved in the ledger: a partial integration assessment and an unreviewed private-evidence handoff prevent a final decision.
+
+**Where:** `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
+---
+
+#### Finding 4: Future evaluation authority
+
+**Not yet assessed** &#183; low impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** An integration observation concerns the distinction between historical evidence and authorization for future evaluation trials.
+
+**Why:** Unresolved in the ledger: the observation has no accepted final decision.
+
+**Where:** `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
+---
+
+#### Finding 5: Discovery and scoring separation
+
+**Not yet assessed** &#183; low impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** An integration observation concerns separation of future discovery inputs from scoring evidence.
+
+**Why:** Unresolved in the ledger: no accepted final decision establishes a defect or rejects the observation.
+
+**Where:** `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
+---
+
+#### Finding 6: Baseline timing description
+
+**Not yet assessed** &#183; low impact &#183; Category unavailable &#183; found in: First review
+
+**What was reported:** A performance candidate questions whether the documented timing-reader limitation matches the pinned candidate baseline.
+
+**Why:** Unresolved: the ledger retains the proposed discrepancy without an accepted final decision or correction.
+
+**Where:** `docs/evaluations/pr-97.md`
+
+<details><summary>Full decision history</summary>
+
+No adjudication decision was recorded.
+
+</details>
+
 ## Process record
 
 | Step | Role | Attempt | Result |
@@ -103,18 +217,26 @@ Claims judged not to be defects, including rejected duplicates.
 | A0003 | Implementer | 1 | complete |
 | A0004 | Commit | 1 | complete |
 | A0005 | Draft PR | 1 | complete |
-| A0006 | Initial audit | 1 | reserved |
+| A0006 | Initial audit | 1 | complete |
+| A0007 | Review | 1 | blocked |
+| A0008 | Review | 2 | retired |
+| A0009 | Incomplete draft status | 1 | blocked |
+| A0010 | Incomplete audit | 1 | reserved |
 
 ## Identifiers
 
 For tooling and cross-checking only; not needed to read this report.
 
 - Development run: `64cfb783abad4a20ba543e6798fd59b0`
-- Publication assignment: `A0006`
+- Publication assignment: `A0010`
 - Audited published commit: `d53104068f9799da797ebbaf1ddb90a2fe1f3381`
 - PR head at publication: `d53104068f9799da797ebbaf1ddb90a2fe1f3381`
 - Audited snapshot: `fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825`
 - Published comparison base: `7d6f08dd656571fe88b8bd08c7aea67f94382a29`
-- Exported evidence bundle identity (audit.json SHA-256): `dc86e9a841eca319c6c8a2bf4c8131a25cf20947643b3f392409f768659e3143`
+- Attempted-review local HEAD: `d53104068f9799da797ebbaf1ddb90a2fe1f3381`
+- Attempted-review worktree snapshot: `fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825`
+- Attempted snapshot matches published snapshot: Yes
+- Review ledger: `b081829573854a39a45b9af013c454b9` (findings 1, 2, 3, 4, 5, 6)
+- Exported evidence bundle identity (audit.json SHA-256): `ebe516658f23da17af1ce526bff5bdc49e802fb11fc51e0578857ff87fb3798d`
 - Exact two-file approval identity is retained in the publication receipt.
 

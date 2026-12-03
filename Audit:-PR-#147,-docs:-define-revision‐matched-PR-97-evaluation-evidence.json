@@ -1,9 +1,14 @@
 {
   "approval": "8fb8d83fd0c6dfaee8eab8ac9368416fadecc86788a99af6180d41c80dca143b",
-  "assignment": "A0006",
+  "assignment": "A0010",
+  "attempted_review": {
+    "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+    "matches_published": true,
+    "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825"
+  },
   "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
   "comparison_base": "7d6f08dd656571fe88b8bd08c7aea67f94382a29",
-  "consumed_assignments": 6,
+  "consumed_assignments": 10,
   "history": [
     {
       "attempt": 1,
@@ -71,9 +76,57 @@
       "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
       "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
       "id": "A0006",
+      "outcome": "complete",
+      "report_digest": "5e9e66484da4199d1f885ea82aee45b1765f41f415ded42af25746ba1b6ba8ac",
+      "role": "audit-initial",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0007",
+      "outcome": "blocked",
+      "report_digest": "cab927d7a93d277818e5c3524041ff6f075a28f8e9758bdd326b12933db853a2",
+      "role": "review",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 2,
+      "audit_disabled": null,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0008",
+      "outcome": "retired",
+      "report_digest": null,
+      "role": "review",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0009",
+      "outcome": "blocked",
+      "report_digest": "e0250271cd6bbefaa9a1cd6221ef499fabb7950c414ce529aa65ade3284cb18e",
+      "role": "draft-status",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": false,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0010",
       "outcome": "reserved",
       "report_digest": null,
-      "role": "audit-initial",
+      "role": "audit-incomplete",
       "task": null,
       "worker_digest": null
     }
@@ -119,11 +172,81 @@
   },
   "models": [
     {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0006",
+      "record_digest": "05269f8a456464c967b5513d1c26922a9467ca859d03b147bb22c2cbf156a873",
+      "role": "audit-initial",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "0206c6ad2ac9e1e4e49dfd399afc7d662c6d8d853c16262298c4e8ce634c402f",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "d70eb1b7d7936f92e0df509a4f1df68a367c8c2a7e592b5f90fbf20cb7740c5a",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "d4f2ca21dfdae620998ba0f6f73657c2245e78b635f975bf4bec93db1799845e",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "56dd4a34ebb69e6fd852ba3bd56d048db356db98e2e64d976b14347200af6790",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
       "actual_effort": null,
       "actual_model": null,
       "assignment": "A0002",
       "record_digest": "c9193fe618b6b708b835dc3cd071ed3754cb95f592e0e2821c85a5ddba547878",
       "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "772536da012b32cacfaab195700e64a4424bb81cbdb14ef3679f57bee73af7c6",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "71f82f50e012d082f21862fc8b10b4932d7eb58665ac716e3f9ce0c2cd99de8c",
+      "role": "review-owner",
       "selected_effort": null,
       "selected_model": null,
       "source": "unavailable"
@@ -141,9 +264,99 @@
     {
       "actual_effort": "high",
       "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "9bb24483badca8b67753b4ec156015f9e78c03776652c754eb6cf737a3d340a4",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "d6c35351a90141a9216386ea2d395c97fd88a9c73cf8e501300dd39a4ebcc987",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "bfefcdf8191b6183abef8a57e52e8f041c9a09a9395bb49e4261e4ebb886824b",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
       "assignment": "A0002",
       "record_digest": "072352e060f12a0aa06ef3b3c9ffe0b38e66c57ce4bbe04c7eea896586f6d032",
       "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "e1f58af6bebed43940ca489a0a1d4486868f09baaf4b5efb1e43791773c5ddec",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "620cbcb849bd64a51b8b48793883e16e18ce144b68ff7eec83fafc6cc34b2abe",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "354f4a7cd3f9b757102b36668308f127cbfa5fecc9c86f788056816918f4d4b8",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "f290bd76a0c9347c2e413601753e2ae4f40feb83ae12787eae3141763b117154",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0009",
+      "record_digest": "d5580459b0c196c1f70b8573617cfc03b84ad0c2613624a6c9c5adc725ba9270",
+      "role": "draft-status",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "cb28a15a93b4a2422b97a4b795c1f154cf9b9e40267462e78355767bf68abefa",
+      "role": "reviewer",
       "selected_effort": null,
       "selected_model": null,
       "source": "native-workflow"
@@ -171,6 +384,116 @@
     {
       "actual_effort": null,
       "actual_model": null,
+      "assignment": "A0010",
+      "record_digest": "d6c752f0dd1e0060ad2211bd5056b10590ceb76281e8125aab47eaa3099a518b",
+      "role": "audit-incomplete",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "17e1f76568298ee0a2b969d64a61218cec372413fe93eae04a16f104941bf2a8",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "2abc8baf4ef5982b5b8711b644f7a5153f3c690eab4c92f7b7b665fce3c1cc58",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0009",
+      "record_digest": "aa47e5d78e6c2449e7e5463adec177c932023af976619b50820bfeaa43ae1d76",
+      "role": "draft-status",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "298170e38ec0880cea576b2077e94b71f98f87813d5ff95872d6cc6e51e117c3",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "3aa7fa74952f9dae72f27644a6afc6261e1372ddb02bb7288bffb954de33f713",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "6512ed0917a4ca23b04e833bf691a1505bc97ea5952b60d95767d0dd4b46b3cc",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "a93b197dd0b4f0d73fd0a5efe765a8e70e64cb5a717c3b7fdaa322b63333bb24",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "a49c860446ba6bc0f1ed9af8d5dab4fc2b84a4d098788bf772d088abffb3cc09",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "554d8430cd6ddfe0841565f959b83f4b11bf3d8ec8b1fcedbede190bf39dfcc0",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "3b473311db0f52b79fcf579d0de8113ff223ddb094686619fa36c245a5b82f77",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
       "assignment": "A0004",
       "record_digest": "cf44fd70ddbea12337d1a02158838e0ba67822b0de23e5b980cc7e3b3bb6af39",
       "role": "commit",
@@ -189,11 +512,131 @@
       "source": "unavailable"
     },
     {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "7a28157ee4e972e79b4c8a4193da5b8b8014d89214ead3d02a8ffff8e27b75f2",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
       "actual_effort": null,
       "actual_model": null,
       "assignment": "A0006",
       "record_digest": "a570143fae6cda1711611301c24d0c3b568ae67b8e74391cad9d6de27d7c4381",
       "role": "audit-initial",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "fc57f97e27599cdbeecb9458beaa0dad14c2ea5b376b556858714b6f04e39f04",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "5646d95522d810d0cf574d21fb672148904b7b3cca08e8702077f83c839834e4",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "917a2253b48e2cd10ad2c06b8169109e6a91b131a7039b25766aa6ee736979c0",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "a3f6b48dc2c9031eb54c6e8c7a8e21860de628973e496c33784b781655fa867d",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "c04fdfdd906a83e32b7a91e456d91313aa932396caa5dc7c91abe3d9bf9a8a2a",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "a8fb9630cf02ed1eef96eb2f6c26c6904033612afd33a901d9497ab38cb7db35",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "b74bf9353e964bd3c050bb066f338fabd00ff34992c69f320eddaae42cf2440d",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "a5cf27cbcc06a7b0ba988821bcd5e68836da4b18e1183b2c2d91f241c7cb0793",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "219a884dafc5e6e521bfbeb3190accd357fcf29fdf414d9f1a637d30b99afdbb",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "6d159562e00a8751ac79668d39d150ff83acf50f74a6a2897c694ac62c208db3",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "07339cd650794e29d323b9b7805284eb4e5f50583f4efa291f75d260343483cf",
+      "role": "adjudicator",
       "selected_effort": null,
       "selected_model": null,
       "source": "unavailable"
@@ -211,9 +654,159 @@
     {
       "actual_effort": "high",
       "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "aacfb3c49fafb3deed6c03bfdc3d8f98848ec15add6e73957dd453b8961bfb4a",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "9e82ecf95247836f97525685a5aff3e20141418b416e3bd1126cd4c8d5273b17",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "ebcb8c7d83ff0e615abba89ef9c531407009034959576e61aa0e73038e6225bb",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "3fe21adb1a5d5cf5e7c5dd605f88328aaafd6f02ed2fdaea1993e981275db6e7",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "fa666dd8c1e7ea1cf5e38361b64efcd380dfec866011c1d31bb1a06cb8b1d233",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "ca1ffd82af8b3a6f2874e7601515b9a872334b7aff16e092ab37b0165a7698a2",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "b2b71ede9b47db703fb5208c4d424b1323306c8a5cbfcbfccadec9b6c5cdf4a5",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "6351c14695c79e43792e39ca8ac7d5e8b49639d0e000317bc3c03dbb17881f05",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "d59d5cd47f189aa7779959d2ee34886f875b46235ed94d3dd81bbd586f942d1e",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "1d3cc40fbf39c55f431df7e83fe1f64ef96e2024e35b0318d6c1494a500b470b",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "92438282385436b5b12c45e7fb2389c06367551e615d8b069d4265edbd19f103",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "749937254d13ca3a3896c2e79ae0f8b4f80f9949f8c782d9d348abcdbb2da8a7",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "8d45f77bd8850949f6673b05c8bc8887e110bb7b24292f0ee80bf852d39daa3a",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
       "assignment": "A0001",
       "record_digest": "62a328be181fc8ace3dc733ea08e18ad06e16f31acff5f1d3024c202ec9f32dd",
       "role": "preflight",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "76825666de00768dbcf79d7ed61e637637f3dc9624bd12415c82659b48502d63",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0007",
+      "record_digest": "eed75f4570896327c91ed95070511284d81e69025d1c7afaf96477a6849b4294",
+      "role": "reviewer",
       "selected_effort": null,
       "selected_model": null,
       "source": "native-workflow"
@@ -232,53 +825,134 @@
   "models_unavailable": false,
   "pr": "pr-97-evaluation",
   "public": {
-    "findings": [],
+    "findings": [
+      {
+        "decisions": [],
+        "id": "F001",
+        "key": "public-private-exposure-boundary",
+        "locations": [
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved: the ledger records a pending candidate, not an accepted disclosure defect. Relevant source-comparison coverage remains incomplete.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "A documentation candidate questions whether the public explanation preserves the intended separation of future design and evaluation inputs. Specific private membership and expected judgments are withheld.",
+        "tracking_issues": []
+      },
+      {
+        "decisions": [],
+        "id": "F002",
+        "key": "revision-matched-case-attribution",
+        "locations": [
+          "docs/evaluations/pr-97-cases.json",
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved: the collected assessment lacks a required independent public-presentation judgment, and the ledger contains no accepted decision.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "A correctness candidate questions whether the case-to-run attribution satisfies the evidence-definition requirements. Private case identities and expected results are withheld.",
+        "tracking_issues": []
+      },
+      {
+        "decisions": [],
+        "id": "F003",
+        "key": "public-private-evidence-handoff",
+        "locations": [
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved in the ledger: a partial integration assessment and an unreviewed private-evidence handoff prevent a final decision. This is not a confirmed defect.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "An integration observation concerns the boundary between the public definition and private evidence needed for scoring.",
+        "tracking_issues": []
+      },
+      {
+        "decisions": [],
+        "id": "F004",
+        "key": "future-evaluation-authority",
+        "locations": [
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved in the ledger: the observation has no accepted final decision. Its presence does not establish an authorization defect or authorize any trial.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "An integration observation concerns the distinction between historical evidence and authorization for future evaluation trials.",
+        "tracking_issues": []
+      },
+      {
+        "decisions": [],
+        "id": "F005",
+        "key": "discovery-and-scoring-separation",
+        "locations": [
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved in the ledger: no accepted final decision establishes a defect or rejects the observation. No private inputs or expected answers are published here.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "An integration observation concerns separation of future discovery inputs from scoring evidence.",
+        "tracking_issues": []
+      },
+      {
+        "decisions": [],
+        "id": "F006",
+        "key": "baseline-timing-description",
+        "locations": [
+          "docs/evaluations/pr-97.md"
+        ],
+        "rationale": "Unresolved: the ledger retains the proposed discrepancy without an accepted final decision or correction. This audit does not independently establish a current runtime defect.",
+        "review": "b081829573854a39a45b9af013c454b9",
+        "summary": "A performance candidate questions whether the documented timing-reader limitation matches the pinned candidate baseline.",
+        "tracking_issues": []
+      }
+    ],
     "issues": [
       "https://github.com/ioncache/ioncache-ai-tools/issues/132",
       "https://github.com/ioncache/ioncache-ai-tools/issues/102"
     ],
     "limitations": [
-      "This initial audit records review_status not_started. Empty finding and regression lists do not establish that the documentation or historical plugin has no defects.",
-      "Historical feedback assessments, completed run labels, source hashes and structural checks are not proof of semantic completeness or an aggregate miss rate.",
+      "The review is incomplete, not clean or accepted. Six pending ledger entries are not six confirmed defects, and zero recorded fixes does not establish that no fix is needed.",
+      "The run's cumulative reporting view retains an inventory gap. The audit helper can read the original ledger's six pending entries, but this does not repair the missing accepted assessment handoff or the PR's stale zero-pending text.",
+      "The review owner's security and integration source-coverage gaps remain open. This publication does not perform those missing comparisons.",
+      "Historical feedback assessments, completed run labels, hashes and structural checks do not prove semantic completeness or an aggregate miss rate.",
       "The public definition alone is insufficient for scoring. Missing private evidence makes an affected comparison unavailable, not a pass.",
-      "No assessed unresolved material findings are recorded for this development PR yet; counted-only and awaiting-assessment counts are zero. This preserves the draft's known-issues disclosure, not a clean-review verdict.",
-      "The approved policy uses native configured defaults. Actual model and effort identities were not exposed to this worker; no model ranking, price comparison or identity inference is claimed.",
-      "Audit publication authorizes only the reviewed narrative and selected process evidence, not private records, transcripts, reserved answers, issue closure, review approval or merging."
+      "No follow-up issue receipt is recorded for these unassessed candidates. Existing issue links describe the approved work, not newly filed defect tickets.",
+      "Configured model requests remain separate from observations. This audit worker's actual model and effort were unavailable; no model ranking, price comparison or identity inference is claimed.",
+      "PR readiness changed outside this bounded audit operation. The audit changes neither readiness nor the existing known-issues text, and it does not close either issue, approve or merge the PR."
     ],
-    "method": "The implementation report records reconciliation of historical feedback and retained review artifacts, source-content correspondence, supported rejections and explicit uncertainties. This audit inspected the published documentation, prior implementation/check/commit/draft receipts, approved input identities and current local and remote publication state. It did not repeat historical discovery, independently re-score the private corpus or execute historical target code. Historical PR 97 findings are subjects of the documentation, not findings from a review of this PR. No current-run review ledger exists at this initial stage.",
-    "not_verified": "Independent semantic acceptance of the new documentation, final publication verification and readiness remain later assignments. No historical target tests, dependency installation or live finding-quality evaluation was performed. Historical native premises, absent artifacts, backend identity and hidden context remain limitations. Future evaluation budget, quality thresholds, false-positive tolerance and runtime/cost targets are undecided.",
+    "method": "This audit reads the approved inputs, retained initial publication, blocked review-owner and draft-status reports, original ledger candidate metadata, the verification receipt and current publication state. It does not adjudicate candidates, repeat historical discovery, rescore private cases or repair the executing plugin. The review owner reports eleven retained independent assessments, ten successful bindings, one missing public-presentation judgment and a partial integration assessment that prevents final materialization. Security and integration retain source-comparison gaps. The ledger contains no final decisions or recorded fixes. Candidate descriptions below are disclosure-limited, unresolved proposals, not confirmed defects.",
+    "not_verified": "No accepted final semantic review, completed source-gap supplements, final publication-verification assignment or run-authorized readiness transition is established. No historical target tests, dependency installation or live finding-quality evaluation was performed. Historical native premises and absent artifacts remain limitations. Future evaluation budget, quality thresholds, false-positive tolerance and runtime/cost targets remain undecided.",
     "planning": {
       "effort": null,
       "human_approved": true,
       "model": null
     },
     "regressions": [],
-    "summary": "Initial audit of the documentation-only PR 97 evaluation-evidence definition for issue 132. The verified implementation is published as draft PR 147. It adds a sanitized historical definition, revision identities, exposed calibration examples and a link from the evaluation guide. Raw records, reserved membership and expected judgments remain private. Independent review of this new documentation has not started; this audit is not acceptance, readiness or a model-quality result.",
+    "summary": "Incomplete process audit for the documentation-only PR 97 evaluation-evidence definition in PR 147. The published documentation remains unchanged. Independent review did not reach acceptance: six ledger candidates remain pending, assessment handoffs are incomplete and two source-coverage gaps remain open. The PR is currently open and non-draft following a separate readiness change; that observed GitHub state does not establish this run's acceptance. This audit supersedes the initial audit without approving the change or claiming a completed evaluation.",
     "verification": [
       {
         "check": "Documentation whitespace",
-        "result": "Passed in the retained implementation check receipt; the commit worker also reports passing checks after the content-preserving commit.",
-        "runner": "Implementation check helper; subsequent commit-worker verification"
+        "result": "Passed in the retained review-owner check receipt at the unchanged published snapshot. Exit zero with empty, untruncated output.",
+        "runner": "Approved check helper, observed by the review owner; receipt inspected by audit worker"
       },
       {
         "check": "Evaluation-definition JSON parsing",
-        "result": "Passed in the retained implementation check receipt. Parsing establishes readable JSON, not the truth or completeness of historical judgments.",
-        "runner": "Implementation check helper"
+        "result": "Passed in the same retained receipt. This establishes readable JSON, not the truth or completeness of its evidence.",
+        "runner": "Approved check helper; receipt inspected by audit worker"
       },
       {
         "check": "No tracked changes outside documentation",
-        "result": "Passed in the retained implementation check receipt. The published delta contains three documentation files; the audit worker observed a clean owned worktree.",
-        "runner": "Implementation check helper; commit, draft and audit workers"
+        "result": "Passed in the retained receipt. The audit worker also observed a clean owned worktree.",
+        "runner": "Approved check helper; current Git status readback by audit worker"
       },
       {
         "check": "Published revision",
-        "result": "The local HEAD, owned remote branch and open draft PR head match the committed documentation revision.",
+        "result": "Local HEAD, the owned remote branch and the open PR head match. No attempted correction is present in the clean worktree.",
         "runner": "Audit worker using Git and GitHub readback"
       },
       {
-        "check": "Independent review of this documentation",
-        "result": "Not started. Implementation checks and publication are not independent review acceptance.",
-        "runner": "Not yet assigned"
+        "check": "Independent semantic acceptance",
+        "result": "Incomplete. Six pending candidates, unusable or partial assessment handoffs and two source-coverage gaps remain. No final merge judgment or accepted correction was produced.",
+        "runner": "Retained blocked review-owner report and original ledger"
+      },
+      {
+        "check": "PR reporting state",
+        "result": "The separate draft-status worker could not update a PR that was already non-draft. The existing Known issues not fixed here section still says zero awaiting assessment; the retained review ledger instead contains six pending candidates. This audit preserves that section because it owns only the audit links.",
+        "runner": "Retained draft-status report and current GitHub readback"
       }
     ]
   },
@@ -289,6 +963,18 @@
     "title": "docs: define revision-matched PR 97 evaluation evidence"
   },
   "requested_models": {
+    "adjudicator": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "audit-incomplete": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
     "audit-initial": [
       {
         "effort": null,
@@ -302,6 +988,12 @@
       }
     ],
     "draft": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "draft-status": [
       {
         "effort": null,
         "model": null
@@ -324,12 +1016,238 @@
         "effort": null,
         "model": null
       }
+    ],
+    "review-owner": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "reviewer": [
+      {
+        "effort": null,
+        "model": null
+      }
     ]
   },
-  "review_status": "not_started",
-  "reviews": [],
+  "review_status": "incomplete",
+  "reviews": [
+    {
+      "assignment_ids": [
+        "A0007"
+      ],
+      "available": true,
+      "base": "7d6f08dd656571fe88b8bd08c7aea67f94382a29",
+      "events": [
+        {
+          "evidence_digest": "085f0e4211d2af52cbe96c05c126c504a649a29cc9ea6144ee4ff193396041ff",
+          "sequence": 1,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T14:42:52.021108+00:00",
+          "type": "start_review"
+        },
+        {
+          "evidence_digest": "2a7346b678a2b9298f573bffb3568e4c8d9487be97e28ed02fc60a7478fb9653",
+          "sequence": 2,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:47.243405+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "faf33f627bde94f2edfe3b87f33c461275be2db65abe8c930112bab8dd476aab",
+          "sequence": 3,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:47.471496+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "2f994a6eae976e661bf76a32a6ce7578651ea0cce01e5cc5adf8dbd7c28fcad6",
+          "sequence": 4,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:47.728749+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "4c64f57e44755f0312a24aa2022638ad5c164d4a69a31db739a202d802f9fd7a",
+          "sequence": 5,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:47.954955+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "b3983d6d55e525994ce0fe043acced8b522263daabba5b51290d8427814a6626",
+          "sequence": 6,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:48.197059+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "ea71da0140722c9766fc732e2c885de7350eaf4413fd73ed277c457aae754e43",
+          "sequence": 7,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:02:48.443330+00:00",
+          "type": "finding"
+        },
+        {
+          "evidence_digest": "d20cd9cefe4f2e5b2c05b648e46ccb29698f5091877fe0422ea5f781016c8c44",
+          "sequence": 8,
+          "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+          "time": "2026-12-03T15:13:20.877691+00:00",
+          "type": "stop"
+        }
+      ],
+      "findings": [
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F001",
+          "locations": [
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            2
+          ],
+          "pass": "First review",
+          "reason": "Unresolved: the ledger records a pending candidate, not an accepted disclosure defect.",
+          "severity": "Low",
+          "summary": "A documentation candidate questions whether the public explanation preserves the intended separation of future design and evaluation inputs. Specific private membership and expected judgments are withheld.",
+          "title": "Public private exposure boundary",
+          "tracking_issues": [],
+          "validation": "pending"
+        },
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F002",
+          "locations": [
+            "docs/evaluations/pr-97-cases.json",
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            3
+          ],
+          "pass": "First review",
+          "reason": "Unresolved: the collected assessment lacks a required independent public-presentation judgment, and the ledger contains no accepted decision.",
+          "severity": "Medium",
+          "summary": "A correctness candidate questions whether the case-to-run attribution satisfies the evidence-definition requirements. Private case identities and expected results are withheld.",
+          "title": "Revision matched case attribution",
+          "tracking_issues": [],
+          "validation": "pending"
+        },
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F003",
+          "locations": [
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            4
+          ],
+          "pass": "First review",
+          "reason": "Unresolved in the ledger: a partial integration assessment and an unreviewed private-evidence handoff prevent a final decision.",
+          "severity": "Low",
+          "summary": "An integration observation concerns the boundary between the public definition and private evidence needed for scoring.",
+          "title": "Public private evidence handoff",
+          "tracking_issues": [],
+          "validation": "pending"
+        },
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F004",
+          "locations": [
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            5
+          ],
+          "pass": "First review",
+          "reason": "Unresolved in the ledger: the observation has no accepted final decision.",
+          "severity": "Low",
+          "summary": "An integration observation concerns the distinction between historical evidence and authorization for future evaluation trials.",
+          "title": "Future evaluation authority",
+          "tracking_issues": [],
+          "validation": "pending"
+        },
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F005",
+          "locations": [
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            6
+          ],
+          "pass": "First review",
+          "reason": "Unresolved in the ledger: no accepted final decision establishes a defect or rejects the observation.",
+          "severity": "Low",
+          "summary": "An integration observation concerns separation of future discovery inputs from scoring evidence.",
+          "title": "Discovery and scoring separation",
+          "tracking_issues": [],
+          "validation": "pending"
+        },
+        {
+          "category": [],
+          "decisions": [],
+          "details_available": true,
+          "disposition": "open",
+          "id": "F006",
+          "locations": [
+            "docs/evaluations/pr-97.md"
+          ],
+          "observations": [
+            7
+          ],
+          "pass": "First review",
+          "reason": "Unresolved: the ledger retains the proposed discrepancy without an accepted final decision or correction.",
+          "severity": "Low",
+          "summary": "A performance candidate questions whether the documented timing-reader limitation matches the pinned candidate baseline.",
+          "title": "Baseline timing description",
+          "tracking_issues": [],
+          "validation": "pending"
+        }
+      ],
+      "fix_cycles": 0,
+      "history_digest": "19630bc8b22674aebd49c4c013c7b6943ce837f5eb910f8f55ccbad862ba47d7",
+      "id": "b081829573854a39a45b9af013c454b9",
+      "limits": {
+        "inner": 1,
+        "outer": 1
+      },
+      "loops": 1,
+      "outcome": "blocked",
+      "passes": [
+        {
+          "assessed": 0,
+          "assigned": 0,
+          "categories": [],
+          "checks": [],
+          "complete": false,
+          "invalidated": false,
+          "kind": "review",
+          "name": "First review",
+          "results": [],
+          "settled": false,
+          "to_fix": 0
+        }
+      ],
+      "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825"
+    }
+  ],
   "run": "64cfb783abad4a20ba543e6798fd59b0",
   "schema": 2,
   "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
-  "stage": "audit-initial"
+  "stage": "audit-incomplete"
 }

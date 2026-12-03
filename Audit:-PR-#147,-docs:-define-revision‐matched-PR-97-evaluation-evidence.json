@@ -1,0 +1,335 @@
+{
+  "approval": "8fb8d83fd0c6dfaee8eab8ac9368416fadecc86788a99af6180d41c80dca143b",
+  "assignment": "A0006",
+  "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+  "comparison_base": "7d6f08dd656571fe88b8bd08c7aea67f94382a29",
+  "consumed_assignments": 6,
+  "history": [
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0001",
+      "outcome": "complete",
+      "report_digest": "053b19a2e73102c41f79c96056d2fa0c11f20b14c4b03038a1f38adf0dfca00c",
+      "role": "preflight",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0002",
+      "outcome": "complete",
+      "report_digest": "d49b8d4ef5d0f8d1ef379838c6480940875f894ae7bdd66ebc02fab00f54c2dd",
+      "role": "prepare",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "9f45945c4d4a5adfebf53c37d00fdb49fa9a79e54773f215246eb091a3f35297",
+      "code_commit": "7d6f08dd656571fe88b8bd08c7aea67f94382a29",
+      "id": "A0003",
+      "outcome": "complete",
+      "report_digest": "5873d62ac752fc1a507d35a4b18384445dd75a813e47bc92e2a7ff2fdadbdafe",
+      "role": "implement",
+      "task": "revision-matched-evidence",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "4e177d2a2ed05029c8db4ac323f5a3847afe1a50f39319540b4e090c9f152ce3",
+      "code_commit": "7d6f08dd656571fe88b8bd08c7aea67f94382a29",
+      "id": "A0004",
+      "outcome": "complete",
+      "report_digest": "aeda9f6934f8d43b12e8c8f5bfe3c6c75e04497132e551733270d351fd9fdd2e",
+      "role": "commit",
+      "task": "revision-matched-evidence",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0005",
+      "outcome": "complete",
+      "report_digest": "65ec8f50df645db2d51101b871b95d01499ff8f1eed616cbc7bfc748cf6d9b3e",
+      "role": "draft",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": false,
+      "before_snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+      "code_commit": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+      "id": "A0006",
+      "outcome": "reserved",
+      "report_digest": null,
+      "role": "audit-initial",
+      "task": null,
+      "worker_digest": null
+    }
+  ],
+  "inputs": [
+    {
+      "digest": "670e87988f12b572e35c1e065a1c5d44131f099e55b981f5b5aad4cec5d9e9ec",
+      "role": "requirements"
+    },
+    {
+      "digest": "60aea05dda3faaca7b140d86eead743b9bf054cb254517b0e45548e3dd1283b9",
+      "role": "design"
+    },
+    {
+      "digest": "24403fb8bf0c56cebe7367d015e44217abeb5946e0813c99fdaa366afb915174",
+      "role": "design"
+    },
+    {
+      "digest": "09020e2595921ef99f62a5a6de1459903ef8edb69e71b92f9355153d12eafad0",
+      "role": "plan"
+    }
+  ],
+  "limitations": [
+    "Publication-reviewed narrative is supplied evidence, not independently proven truth.",
+    "Private inputs, prompts, source objects and raw reports are excluded.",
+    "Missing history remains unavailable; this is not a complete native execution log.",
+    "Hashes detect changed evidence but do not authenticate authors or prove isolation.",
+    "An empty regression list means no relationship was supplied, not no regressions.",
+    "Selected models are requests, not observations; null actual identities remain unknown.",
+    "Native model observations are supplied evidence, not independently authenticated."
+  ],
+  "limits": {
+    "assignments": 24,
+    "attempts": 2,
+    "fix_cycles": 1,
+    "review_dispatches": 120,
+    "review_loops": 1
+  },
+  "metrics": {
+    "cost": null,
+    "tokens": null,
+    "worker_durations": null
+  },
+  "models": [
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0002",
+      "record_digest": "c9193fe618b6b708b835dc3cd071ed3754cb95f592e0e2821c85a5ddba547878",
+      "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0004",
+      "record_digest": "cab5f227be3714348abd133dcd4962915bca7d9765023201203d11a07f14f74c",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0002",
+      "record_digest": "072352e060f12a0aa06ef3b3c9ffe0b38e66c57ce4bbe04c7eea896586f6d032",
+      "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0005",
+      "record_digest": "ff4fa33aad635338e6dee1e061a2699735cf1885503bd860646e14289ae5257a",
+      "role": "draft",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0003",
+      "record_digest": "3b7a0370641e3a113b30332f9089f39dcd559da44628e29cf7191cf1cbde456a",
+      "role": "implement",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "cf44fd70ddbea12337d1a02158838e0ba67822b0de23e5b980cc7e3b3bb6af39",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0001",
+      "record_digest": "0339e237fb64e6e4b7dd032144d9591b0344a04e012c11693b637e5edf353b4f",
+      "role": "preflight",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0006",
+      "record_digest": "a570143fae6cda1711611301c24d0c3b568ae67b8e74391cad9d6de27d7c4381",
+      "role": "audit-initial",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0003",
+      "record_digest": "57c81f42e0655e8839f6a1780373845c63cdfcef711973e4200b089704bd0f36",
+      "role": "implement",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "high",
+      "actual_model": "gpt-6-astra",
+      "assignment": "A0001",
+      "record_digest": "62a328be181fc8ace3dc733ea08e18ad06e16f31acff5f1d3024c202ec9f32dd",
+      "role": "preflight",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "1f82fffa6066812cfbb7d3e9d276a30c63f7f948a1959830219c7d8979a4ca29",
+      "role": "draft",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    }
+  ],
+  "models_unavailable": false,
+  "pr": "pr-97-evaluation",
+  "public": {
+    "findings": [],
+    "issues": [
+      "https://github.com/ioncache/ioncache-ai-tools/issues/132",
+      "https://github.com/ioncache/ioncache-ai-tools/issues/102"
+    ],
+    "limitations": [
+      "This initial audit records review_status not_started. Empty finding and regression lists do not establish that the documentation or historical plugin has no defects.",
+      "Historical feedback assessments, completed run labels, source hashes and structural checks are not proof of semantic completeness or an aggregate miss rate.",
+      "The public definition alone is insufficient for scoring. Missing private evidence makes an affected comparison unavailable, not a pass.",
+      "No assessed unresolved material findings are recorded for this development PR yet; counted-only and awaiting-assessment counts are zero. This preserves the draft's known-issues disclosure, not a clean-review verdict.",
+      "The approved policy uses native configured defaults. Actual model and effort identities were not exposed to this worker; no model ranking, price comparison or identity inference is claimed.",
+      "Audit publication authorizes only the reviewed narrative and selected process evidence, not private records, transcripts, reserved answers, issue closure, review approval or merging."
+    ],
+    "method": "The implementation report records reconciliation of historical feedback and retained review artifacts, source-content correspondence, supported rejections and explicit uncertainties. This audit inspected the published documentation, prior implementation/check/commit/draft receipts, approved input identities and current local and remote publication state. It did not repeat historical discovery, independently re-score the private corpus or execute historical target code. Historical PR 97 findings are subjects of the documentation, not findings from a review of this PR. No current-run review ledger exists at this initial stage.",
+    "not_verified": "Independent semantic acceptance of the new documentation, final publication verification and readiness remain later assignments. No historical target tests, dependency installation or live finding-quality evaluation was performed. Historical native premises, absent artifacts, backend identity and hidden context remain limitations. Future evaluation budget, quality thresholds, false-positive tolerance and runtime/cost targets are undecided.",
+    "planning": {
+      "effort": null,
+      "human_approved": true,
+      "model": null
+    },
+    "regressions": [],
+    "summary": "Initial audit of the documentation-only PR 97 evaluation-evidence definition for issue 132. The verified implementation is published as draft PR 147. It adds a sanitized historical definition, revision identities, exposed calibration examples and a link from the evaluation guide. Raw records, reserved membership and expected judgments remain private. Independent review of this new documentation has not started; this audit is not acceptance, readiness or a model-quality result.",
+    "verification": [
+      {
+        "check": "Documentation whitespace",
+        "result": "Passed in the retained implementation check receipt; the commit worker also reports passing checks after the content-preserving commit.",
+        "runner": "Implementation check helper; subsequent commit-worker verification"
+      },
+      {
+        "check": "Evaluation-definition JSON parsing",
+        "result": "Passed in the retained implementation check receipt. Parsing establishes readable JSON, not the truth or completeness of historical judgments.",
+        "runner": "Implementation check helper"
+      },
+      {
+        "check": "No tracked changes outside documentation",
+        "result": "Passed in the retained implementation check receipt. The published delta contains three documentation files; the audit worker observed a clean owned worktree.",
+        "runner": "Implementation check helper; commit, draft and audit workers"
+      },
+      {
+        "check": "Published revision",
+        "result": "The local HEAD, owned remote branch and open draft PR head match the committed documentation revision.",
+        "runner": "Audit worker using Git and GitHub readback"
+      },
+      {
+        "check": "Independent review of this documentation",
+        "result": "Not started. Implementation checks and publication are not independent review acceptance.",
+        "runner": "Not yet assigned"
+      }
+    ]
+  },
+  "publication": {
+    "date": "2026-12-03",
+    "head": "d53104068f9799da797ebbaf1ddb90a2fe1f3381",
+    "pr_url": "https://github.com/ioncache/ioncache-ai-tools/pull/147",
+    "title": "docs: define revision-matched PR 97 evaluation evidence"
+  },
+  "requested_models": {
+    "audit-initial": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "commit": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "draft": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "implement": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "preflight": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "prepare": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ]
+  },
+  "review_status": "not_started",
+  "reviews": [],
+  "run": "64cfb783abad4a20ba543e6798fd59b0",
+  "schema": 2,
+  "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
+  "stage": "audit-initial"
+}

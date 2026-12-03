@@ -1249,5 +1249,64 @@
   "run": "64cfb783abad4a20ba543e6798fd59b0",
   "schema": 2,
   "snapshot": "fe47dfcd66e0c4b7066168f148f22199f409042a83d4fb5a75afd2a5e8436825",
-  "stage": "audit-incomplete"
+  "stage": "audit-incomplete",
+  "targeted_recovery": {
+    "record_version": 1,
+    "kind": "separately-authorized-targeted-recovery",
+    "outcome": "complete",
+    "date": "2026-12-03",
+    "pull_request": "https://github.com/ioncache/ioncache-ai-tools/pull/147",
+    "published_commit": "5129ec3e27457fc5e0260b7ed904f528bea5fd10",
+    "original_run_outcome": "incomplete",
+    "original_run_reclassified": false,
+    "original_discovery_reports_retained": 11,
+    "independently_completed_coverage_supplements": 2,
+    "finding_summary": {
+      "canonical_confirmed": 3,
+      "corrected_and_verified": 3,
+      "rejected": 3,
+      "duplicates": 1,
+      "awaiting_assessment": 0,
+      "unresolved_material": 0
+    },
+    "correction_snapshot": "e499ffb2f8759695aebc10c6b499a94c2d9c7ebfc842f7dae9bbac575c719918",
+    "independent_correction_verification": {
+      "verified": 3,
+      "report_sha256": [
+        "608362a724b2e0e12a7e52751ee81cc06ac43d7435ec7adc15837decc411b401",
+        "27cd1a4f098e83ce6887e1d124ba9e540dcfed2aac029c2144f752b420fcd52e",
+        "6da7c3d4de6aa062e28dda8d73b5c6dc834d7efc7f576c63cc8d428436f11f21"
+      ]
+    },
+    "approved_checks": [
+      {
+        "command": "git diff --check 7d6f08dd656571fe88b8bd08c7aea67f94382a29",
+        "result": "passed"
+      },
+      {
+        "command": "python3 -m json.tool docs/evaluations/pr-97-cases.json > /dev/null",
+        "result": "passed"
+      },
+      {
+        "command": "git diff --exit-code 7d6f08dd656571fe88b8bd08c7aea67f94382a29 -- . ':!docs'",
+        "result": "passed"
+      }
+    ],
+    "published_content_matches_verified_content": true,
+    "private_successor_sha256": "2982b1ef06ef0eb3ab08ec3e5b31ced98b8c8686723f6535b54778d8c3325924",
+    "consolidated_evidence_sha256": "78661f5df24a514f7e5e53e269fcd2959d1d92fe7bbe968c3b88e33070a76e35",
+    "coverage_check_sha256": "7ee78b35e21c59e2318dcedca8d54f82cebb333bb2853a9ae9c1c7af3286b674",
+    "publication_verification_sha256": "3e31f24fc3c9ac91e760bf26ed7317a1ad012d29c072645ffa0321cbb6b78d2d",
+    "fresh_single_purpose_workers": 10,
+    "observed_models_and_efforts": "unavailable; not inferred",
+    "readiness_changed": false,
+    "merged": false,
+    "limitations": [
+      "Historical source-binding and native-observation gaps remain explicit.",
+      "No new historical model-quality evaluation or target-code execution was performed.",
+      "Earlier publication is not erased by correcting current prose.",
+      "Original schema-2 fields describe the incomplete automated run; this entry records only the separately authorized recovery.",
+      "Detailed source judgments and raw evidence remain private."
+    ]
+  }
 }

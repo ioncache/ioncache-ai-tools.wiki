@@ -1,3 +1,52 @@
+# PR 147: completed targeted recovery
+
+Pull request: https://github.com/ioncache/ioncache-ai-tools/pull/147
+
+Published revision: `5129ec3e27457fc5e0260b7ed904f528bea5fd10`
+
+Updated: 2026-12-03
+
+## Current outcome
+
+The separately authorized recovery completed the missing independent judgment
+and both bounded evidence checks. It retained the original review reports rather
+than restarting the review roster. Independent consolidation identified three
+canonical findings requiring correction, three rejected candidates and one
+duplicate. All three corrections are now implemented and independently verified;
+no assessed material finding or pending assessment remains in this recovery.
+
+The published changes remain documentation-only. Detailed case correspondence,
+reserved judgments and raw evidence remain private. The public definition pins
+the corrected successor evidence; the predecessor and historical records remain
+unchanged.
+
+## Verification and limits
+
+The three approved formatting, JSON-parsing and documentation-scope checks passed.
+Separate validators checked each correction against the changed content and
+supporting source evidence. The published file bytes match those independently
+verified identities, and the public evidence checksum matches the retained
+successor.
+
+No historical target code, model-quality trial or new historical discovery run
+was executed. Historical source-binding and native-observation gaps remain
+explicit; this recovery does not establish an aggregate miss rate or a current
+model-quality improvement. Earlier public exposure is not erased by correcting
+the current prose.
+
+The original automated run remains recorded as incomplete. Its reports,
+allowances and audit below have not been relabeled as successful. The JSON's
+`targeted_recovery` entry describes this separately authorized continuation;
+the original schema-2 fields describe the earlier run. Recovery used ten fresh
+single-purpose native workers. Their actual model and effort identities were not
+exposed by this dispatch interface and are not inferred.
+
+The PR's existing readiness state is preserved. No approval or merge was performed.
+
+
+<details>
+<summary>Original incomplete-run audit (historical record)</summary>
+
 Pull request: [#147](https://github.com/ioncache/ioncache-ai-tools/pull/147) &#183; Issue: [#132](https://github.com/ioncache/ioncache-ai-tools/issues/132), [#102](https://github.com/ioncache/ioncache-ai-tools/issues/102) &#183; Published 2026-12-03 as an incomplete audit
 
 ## Outcome
@@ -240,3 +289,5 @@ For tooling and cross-checking only; not needed to read this report.
 - Exported evidence bundle identity (audit.json SHA-256): `ebe516658f23da17af1ce526bff5bdc49e802fb11fc51e0578857ff87fb3798d`
 - Exact two-file approval identity is retained in the publication receipt.
 
+
+</details>

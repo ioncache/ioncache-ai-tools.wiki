@@ -2,7 +2,7 @@
 
 Pull request: https://github.com/ioncache/ioncache-ai-tools/pull/147
 
-Published revision: `5129ec3e27457fc5e0260b7ed904f528bea5fd10`
+Published revision: `0236fbc27d488601cf0992f192b494be889d7951`
 
 Updated: 2026-12-03
 
@@ -42,6 +42,21 @@ single-purpose native workers. Their actual model and effort identities were not
 exposed by this dispatch interface and are not inferred.
 
 The PR's existing readiness state is preserved. No approval or merge was performed.
+
+## Commit-message correction
+
+The user authorized a message-only rewrite of
+`5129ec3e27457fc5e0260b7ed904f528bea5fd10` to the published revision above.
+The earlier message exceeded commitlint's 100-character body-line limit.
+The replacement has the same file tree and parent commit, so the independently
+verified documentation and evidence are unchanged.
+
+Both PR commit messages pass the same commitlint command used by CI. GitHub's
+Commit conventions check also passed on the rewritten revision:
+https://github.com/ioncache/ioncache-ai-tools/actions/runs/47161897825/job/144451391358
+
+Both validation runs and all CodeQL checks passed. CodeRabbit concluded neutral.
+No failing or pending checks remained on the rewritten revision.
 
 
 <details>

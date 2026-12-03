@@ -1256,7 +1256,29 @@
     "outcome": "complete",
     "date": "2026-12-03",
     "pull_request": "https://github.com/ioncache/ioncache-ai-tools/pull/147",
-    "published_commit": "5129ec3e27457fc5e0260b7ed904f528bea5fd10",
+    "published_commit": "0236fbc27d488601cf0992f192b494be889d7951",
+    "commit_message_correction": {
+      "previous_commit": "5129ec3e27457fc5e0260b7ed904f528bea5fd10",
+      "user_authorized": true,
+      "failure": "body-max-line-length",
+      "tree": "caabbdcc880c75eb51d7bbfca69c2a43ed607c5f",
+      "tree_unchanged": true,
+      "parent_unchanged": true,
+      "local_pr_commitlint": "passed",
+      "commit_conventions_check": {
+        "conclusion": "success",
+        "url": "https://github.com/ioncache/ioncache-ai-tools/actions/runs/47161897825/job/144451391358"
+      },
+      "ci_summary": {
+        "successful": 7,
+        "neutral": 1,
+        "failed": 0,
+        "pending": 0,
+        "neutral_checks": [
+          "CodeRabbit"
+        ]
+      }
+    },
     "original_run_outcome": "incomplete",
     "original_run_reclassified": false,
     "original_discovery_reports_retained": 11,
